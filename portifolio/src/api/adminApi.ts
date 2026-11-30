@@ -60,12 +60,12 @@ export async function saveUser<T>(user: T): Promise<void> {
   await parseJsonOrThrow(response);
 }
 
-export async function uploadResume(fileBase64: string): Promise<void> {
+export async function uploadResume(fileBase64: string, lang: "pt" | "en" = "pt"): Promise<void> {
   const response = await fetch("/api/admin/upload-resume", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     credentials: "include",
-    body: JSON.stringify({ fileBase64 }),
+    body: JSON.stringify({ fileBase64, lang }),
   });
   await parseJsonOrThrow(response);
 }

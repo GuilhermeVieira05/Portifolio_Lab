@@ -5,11 +5,12 @@ import {
   SiMui, SiFigma, SiVite, SiExpo, SiLinux, SiVercel, SiLangchain, SiPython,
   SiOpenai, SiGooglegemini, SiPhp, SiDjango, SiSpringboot, SiRabbitmq,
   SiPytest, SiNeo4J, SiTerraform, SiDart, SiFlutter,
+  SiAngular, SiHtml5, SiCss3, SiSass, SiNestjs, SiFastapi, SiN8N, SiMysql, SiRedis, SiGrafana, SiK6, SiJest,
 } from "react-icons/si";
 import { FaAws, FaGolang, FaJava } from "react-icons/fa6";
 import { BiVector } from "react-icons/bi";
 import {
-  Language, RocketLaunch, ShoppingCart, Link, Build, Extension,
+  Language, RocketLaunch, ShoppingCart, Link, Build, Extension, Hub, SmartToy, Storage,
 } from "@mui/icons-material";
 
 export const skillIconRegistry: Record<string, ElementType> = {
@@ -18,12 +19,13 @@ export const skillIconRegistry: Record<string, ElementType> = {
   SiMui, SiFigma, SiVite, SiExpo, SiLinux, SiVercel, SiLangchain, SiPython,
   SiOpenai, SiGooglegemini, SiPhp, SiDjango, SiSpringboot, SiRabbitmq,
   SiPytest, SiNeo4J, SiTerraform, SiDart, SiFlutter,
+  SiAngular, SiHtml5, SiCss3, SiSass, SiNestjs, SiFastapi, SiN8N, SiMysql, SiRedis, SiGrafana, SiK6, SiJest,
   FaAws, FaGolang, FaJava,
   BiVector,
 };
 
 export const serviceIconRegistry: Record<string, ElementType> = {
-  Language, RocketLaunch, ShoppingCart, Link, Build, Extension,
+  Language, RocketLaunch, ShoppingCart, Link, Build, Extension, Hub, SmartToy, Storage,
 };
 
 export function resolveSkillIcon(iconName: string): ElementType {

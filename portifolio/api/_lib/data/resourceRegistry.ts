@@ -1,6 +1,6 @@
-import { validateExperience, validateProject, validateSkill, validateService } from "../validation/validators.js";
+import { validateExperience, validateProject, validateSkill, validateService, validateTextItem } from "../validation/validators.js";
 
-export type ResourceName = "experiences" | "projects" | "skills" | "services";
+export type ResourceName = "experiences" | "projects" | "skills" | "services" | "faq" | "process";
 
 type ResourceDefinition = {
   path: string;
@@ -23,6 +23,14 @@ export const RESOURCE_REGISTRY: Record<ResourceName, ResourceDefinition> = {
   services: {
     path: "portifolio/src/data/json/services.json",
     validateItem: validateService,
+  },
+  faq: {
+    path: "portifolio/src/data/json/faq.json",
+    validateItem: validateTextItem,
+  },
+  process: {
+    path: "portifolio/src/data/json/process.json",
+    validateItem: validateTextItem,
   },
 };
 

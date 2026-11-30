@@ -1,39 +1,443 @@
 [
-  { "id": "react", "name": "React", "iconName": "SiReact", "category": "Frontend", "color": "#61DAFB", "bg": "#0B2C3C", "ariaLabel": "React" },
-  { "id": "nextjs", "name": "Next.js", "iconName": "SiNextdotjs", "category": "Frontend", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Next.js" },
-  { "id": "typescript", "name": "TypeScript", "iconName": "SiTypescript", "category": "Frontend", "color": "#3178C6", "bg": "#E3F2FD", "ariaLabel": "TypeScript" },
-  { "id": "javascript", "name": "JavaScript", "iconName": "SiJavascript", "category": "Frontend", "color": "#F7DF1E", "bg": "#FFF9C4", "ariaLabel": "JavaScript" },
-  { "id": "mui", "name": "MUI", "iconName": "SiMui", "category": "Frontend", "color": "#007FFF", "bg": "#E3F2FD", "ariaLabel": "Material UI" },
-  { "id": "tailwind-css", "name": "Tailwind CSS", "iconName": "SiTailwindcss", "category": "Frontend", "color": "#06B6D4", "bg": "#E0F7FA", "ariaLabel": "Tailwind CSS" },
-  { "id": "python", "name": "Python", "iconName": "SiPython", "category": "Backend", "color": "#3776AB", "bg": "#E3F2FD", "ariaLabel": "Python" },
-  { "id": "golang", "name": "Golang", "iconName": "FaGolang", "category": "Backend", "color": "#00ADD8", "bg": "#E3F2FD", "ariaLabel": "Golang" },
-  { "id": "php", "name": "PHP", "iconName": "SiPhp", "category": "Backend", "color": "#777BB3", "bg": "#E3F2FD", "ariaLabel": "PHP" },
-  { "id": "java", "name": "Java", "iconName": "FaJava", "category": "Backend", "color": "#0072B5", "bg": "#E3F2FD", "ariaLabel": "Java" },
-  { "id": "django", "name": "Django", "iconName": "SiDjango", "category": "Backend", "color": "#092E20", "bg": "#E3F2FD", "ariaLabel": "Django" },
-  { "id": "springboot", "name": "SpringBoot", "iconName": "SiSpringboot", "category": "Backend", "color": "#6DB33F", "bg": "#E3F2FD", "ariaLabel": "SpringBoot" },
-  { "id": "nodejs", "name": "Node.js", "iconName": "SiNodedotjs", "category": "Backend", "color": "#5FA04E", "bg": "#E8F5E9", "ariaLabel": "Node.js" },
-  { "id": "express", "name": "Express", "iconName": "SiExpress", "category": "Backend", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Express" },
-  { "id": "prisma", "name": "Prisma", "iconName": "SiPrisma", "category": "Backend", "color": "#2D3748", "bg": "#F5F5F5", "ariaLabel": "Prisma ORM" },
-  { "id": "rabbitmq", "name": "RabbitMQ", "iconName": "SiRabbitmq", "category": "Outros", "color": "#F60", "bg": "#FFF3E0", "ariaLabel": "RabbitMQ" },
-  { "id": "postgresql", "name": "PostgreSQL", "iconName": "SiPostgresql", "category": "Database", "color": "#336791", "bg": "#E3F2FD", "ariaLabel": "PostgreSQL" },
-  { "id": "mongodb", "name": "MongoDB", "iconName": "SiMongodb", "category": "Database", "color": "#47A248", "bg": "#E8F5E9", "ariaLabel": "MongoDB" },
-  { "id": "chromadb", "name": "ChromaDB", "iconName": "BiVector", "category": "Database", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "ChromaDB" },
-  { "id": "neo4j", "name": "Neo4j", "iconName": "SiNeo4J", "category": "Database", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Neo4j" },
-  { "id": "react-native", "name": "React Native", "iconName": "SiReact", "category": "Mobile", "color": "#61DAFB", "bg": "#0B2C3C", "ariaLabel": "React Native" },
-  { "id": "expo", "name": "Expo", "iconName": "SiExpo", "category": "Mobile", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Expo" },
-  { "id": "flutter", "name": "Flutter", "iconName": "SiFlutter", "category": "Mobile", "color": "#02569B", "bg": "#E3F2FD", "ariaLabel": "Flutter" },
-  { "id": "dart", "name": "Dart", "iconName": "SiDart", "category": "Mobile", "color": "#0175C2", "bg": "#E3F2FD", "ariaLabel": "Dart" },
-  { "id": "docker", "name": "Docker", "iconName": "SiDocker", "category": "DevOps", "color": "#2496ED", "bg": "#E3F2FD", "ariaLabel": "Docker" },
-  { "id": "aws", "name": "AWS", "iconName": "FaAws", "category": "DevOps", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "AWS" },
-  { "id": "linux", "name": "Linux", "iconName": "SiLinux", "category": "DevOps", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Linux" },
-  { "id": "vercel", "name": "Vercel", "iconName": "SiVercel", "category": "DevOps", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Vercel" },
-  { "id": "terraform", "name": "Terraform", "iconName": "SiTerraform", "category": "DevOps", "color": "#7B42BC", "bg": "#EDE7F6", "ariaLabel": "Terraform" },
-  { "id": "pytest", "name": "Pytest", "iconName": "SiPytest", "category": "Testing", "color": "#000000", "bg": "#E3F2FD", "ariaLabel": "Pytest" },
-  { "id": "figma", "name": "Figma", "iconName": "SiFigma", "category": "Design", "color": "#F24E1E", "bg": "#FFF3E0", "ariaLabel": "Figma" },
-  { "id": "git", "name": "Git", "iconName": "SiGit", "category": "Tools", "color": "#F05032", "bg": "#FBE9E7", "ariaLabel": "Git" },
-  { "id": "github", "name": "GitHub", "iconName": "SiGithub", "category": "Tools", "color": "#181717", "bg": "#EEEEEE", "ariaLabel": "GitHub" },
-  { "id": "langchain", "name": "Langchain", "iconName": "SiLangchain", "category": "Tools", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Langchain" },
-  { "id": "openai", "name": "OpenAI", "iconName": "SiOpenai", "category": "Tools", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "OpenAI" },
-  { "id": "google-gemini", "name": "Google Gemini", "iconName": "SiGooglegemini", "category": "Tools", "color": "#000000", "bg": "#EEEEEE", "ariaLabel": "Gemini" },
-  { "id": "vite", "name": "Vite", "iconName": "SiVite", "category": "Tools", "color": "#646CFF", "bg": "#EDE7F6", "ariaLabel": "Vite" }
+  {
+    "id": "react",
+    "name": "React",
+    "iconName": "SiReact",
+    "category": "Frontend",
+    "color": "#61DAFB",
+    "bg": "#0B2C3C",
+    "ariaLabel": "React"
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "iconName": "SiNextdotjs",
+    "category": "Frontend",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Next.js"
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "iconName": "SiTypescript",
+    "category": "Frontend",
+    "color": "#3178C6",
+    "bg": "#E3F2FD",
+    "ariaLabel": "TypeScript"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "iconName": "SiJavascript",
+    "category": "Frontend",
+    "color": "#F7DF1E",
+    "bg": "#FFF9C4",
+    "ariaLabel": "JavaScript"
+  },
+  {
+    "id": "mui",
+    "name": "MUI",
+    "iconName": "SiMui",
+    "category": "Frontend",
+    "color": "#007FFF",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Material UI"
+  },
+  {
+    "id": "tailwind-css",
+    "name": "Tailwind CSS",
+    "iconName": "SiTailwindcss",
+    "category": "Frontend",
+    "color": "#06B6D4",
+    "bg": "#E0F7FA",
+    "ariaLabel": "Tailwind CSS"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "iconName": "SiPython",
+    "category": "Backend",
+    "color": "#3776AB",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Python"
+  },
+  {
+    "id": "golang",
+    "name": "Golang",
+    "iconName": "FaGolang",
+    "category": "Backend",
+    "color": "#00ADD8",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Golang"
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "iconName": "SiPhp",
+    "category": "Backend",
+    "color": "#777BB3",
+    "bg": "#E3F2FD",
+    "ariaLabel": "PHP"
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "iconName": "FaJava",
+    "category": "Backend",
+    "color": "#0072B5",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Java"
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "iconName": "SiDjango",
+    "category": "Backend",
+    "color": "#092E20",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Django"
+  },
+  {
+    "id": "springboot",
+    "name": "SpringBoot",
+    "iconName": "SiSpringboot",
+    "category": "Backend",
+    "color": "#6DB33F",
+    "bg": "#E3F2FD",
+    "ariaLabel": "SpringBoot"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "iconName": "SiNodedotjs",
+    "category": "Backend",
+    "color": "#5FA04E",
+    "bg": "#E8F5E9",
+    "ariaLabel": "Node.js"
+  },
+  {
+    "id": "express",
+    "name": "Express",
+    "iconName": "SiExpress",
+    "category": "Backend",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Express"
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma",
+    "iconName": "SiPrisma",
+    "category": "Backend",
+    "color": "#2D3748",
+    "bg": "#F5F5F5",
+    "ariaLabel": "Prisma ORM"
+  },
+  {
+    "id": "rabbitmq",
+    "name": "RabbitMQ",
+    "iconName": "SiRabbitmq",
+    "category": "Backend",
+    "color": "#F60",
+    "bg": "#FFF3E0",
+    "ariaLabel": "RabbitMQ"
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "iconName": "SiPostgresql",
+    "category": "Database",
+    "color": "#336791",
+    "bg": "#E3F2FD",
+    "ariaLabel": "PostgreSQL"
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "iconName": "SiMongodb",
+    "category": "Database",
+    "color": "#47A248",
+    "bg": "#E8F5E9",
+    "ariaLabel": "MongoDB"
+  },
+  {
+    "id": "chromadb",
+    "name": "ChromaDB",
+    "iconName": "BiVector",
+    "category": "Database",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "ChromaDB"
+  },
+  {
+    "id": "neo4j",
+    "name": "Neo4j",
+    "iconName": "SiNeo4J",
+    "category": "Database",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Neo4j"
+  },
+  {
+    "id": "react-native",
+    "name": "React Native",
+    "iconName": "SiReact",
+    "category": "Mobile",
+    "color": "#61DAFB",
+    "bg": "#0B2C3C",
+    "ariaLabel": "React Native"
+  },
+  {
+    "id": "expo",
+    "name": "Expo",
+    "iconName": "SiExpo",
+    "category": "Mobile",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Expo"
+  },
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "iconName": "SiFlutter",
+    "category": "Mobile",
+    "color": "#02569B",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Flutter"
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "iconName": "SiDart",
+    "category": "Mobile",
+    "color": "#0175C2",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Dart"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "iconName": "SiDocker",
+    "category": "DevOps",
+    "color": "#2496ED",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Docker"
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "iconName": "FaAws",
+    "category": "DevOps",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "AWS"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "iconName": "SiLinux",
+    "category": "DevOps",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Linux"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "iconName": "SiVercel",
+    "category": "DevOps",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Vercel"
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform",
+    "iconName": "SiTerraform",
+    "category": "DevOps",
+    "color": "#7B42BC",
+    "bg": "#EDE7F6",
+    "ariaLabel": "Terraform"
+  },
+  {
+    "id": "pytest",
+    "name": "Pytest",
+    "iconName": "SiPytest",
+    "category": "Testing",
+    "color": "#000000",
+    "bg": "#E3F2FD",
+    "ariaLabel": "Pytest"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "iconName": "SiFigma",
+    "category": "Design",
+    "color": "#F24E1E",
+    "bg": "#FFF3E0",
+    "ariaLabel": "Figma"
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "iconName": "SiGit",
+    "category": "Tools",
+    "color": "#F05032",
+    "bg": "#FBE9E7",
+    "ariaLabel": "Git"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "iconName": "SiGithub",
+    "category": "Tools",
+    "color": "#181717",
+    "bg": "#EEEEEE",
+    "ariaLabel": "GitHub"
+  },
+  {
+    "id": "langchain",
+    "name": "Langchain",
+    "iconName": "SiLangchain",
+    "category": "Tools",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Langchain"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "iconName": "SiOpenai",
+    "category": "Tools",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "OpenAI"
+  },
+  {
+    "id": "google-gemini",
+    "name": "Google Gemini",
+    "iconName": "SiGooglegemini",
+    "category": "Tools",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Gemini"
+  },
+  {
+    "id": "vite",
+    "name": "Vite",
+    "iconName": "SiVite",
+    "category": "Tools",
+    "color": "#646CFF",
+    "bg": "#EDE7F6",
+    "ariaLabel": "Vite"
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "iconName": "SiAngular",
+    "category": "Frontend",
+    "color": "#DD0031",
+    "bg": "#2A0A10",
+    "ariaLabel": "Angular"
+  },
+  {
+    "id": "html5",
+    "name": "HTML5",
+    "iconName": "SiHtml5",
+    "category": "Frontend",
+    "color": "#E34F26",
+    "bg": "#2A140D",
+    "ariaLabel": "HTML5"
+  },
+  {
+    "id": "css3",
+    "name": "CSS3",
+    "iconName": "SiCss3",
+    "category": "Frontend",
+    "color": "#1572B6",
+    "bg": "#0C1E2E",
+    "ariaLabel": "CSS3"
+  },
+  {
+    "id": "sass",
+    "name": "Sass",
+    "iconName": "SiSass",
+    "category": "Frontend",
+    "color": "#CC6699",
+    "bg": "#2A1220",
+    "ariaLabel": "Sass"
+  },
+  {
+    "id": "nestjs",
+    "name": "NestJS",
+    "iconName": "SiNestjs",
+    "category": "Backend",
+    "color": "#E0234E",
+    "bg": "#2A0A12",
+    "ariaLabel": "NestJS"
+  },
+  {
+    "id": "fastapi",
+    "name": "FastAPI",
+    "iconName": "SiFastapi",
+    "category": "Backend",
+    "color": "#009688",
+    "bg": "#06231F",
+    "ariaLabel": "FastAPI"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "iconName": "SiN8N",
+    "category": "Tools",
+    "color": "#EA4B71",
+    "bg": "#2A0F18",
+    "ariaLabel": "n8n"
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "iconName": "SiMysql",
+    "category": "Database",
+    "color": "#4479A1",
+    "bg": "#0C1E2E",
+    "ariaLabel": "MySQL"
+  },
+  {
+    "id": "redis",
+    "name": "Redis",
+    "iconName": "SiRedis",
+    "category": "Database",
+    "color": "#FF4438",
+    "bg": "#2A100D",
+    "ariaLabel": "Redis"
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "iconName": "SiGrafana",
+    "category": "DevOps",
+    "color": "#F46800",
+    "bg": "#2A1708",
+    "ariaLabel": "Grafana"
+  },
+  {
+    "id": "k6",
+    "name": "k6",
+    "iconName": "SiK6",
+    "category": "Testing",
+    "color": "#7D64FF",
+    "bg": "#171233",
+    "ariaLabel": "k6"
+  },
+  {
+    "id": "jest",
+    "name": "Jest",
+    "iconName": "SiJest",
+    "category": "Testing",
+    "color": "#C21325",
+    "bg": "#2A0A0E",
+    "ariaLabel": "Jest"
+  }
 ]

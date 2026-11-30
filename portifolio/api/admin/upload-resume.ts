@@ -2,7 +2,10 @@ import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { requireAdminSession } from "../_lib/auth/requireAdminSession.js";
 import { createAdminAuth, createGitHubClient, withGitHubErrorHandling, withErrorHandling } from "../_lib/adminRouteHelpers.js";
 
-const RESUME_PATH = "portifolio/src/assets/curriculo.pdf";
+const RESUME_PATHS: Record<string, string> = {
+  pt: "portifolio/src/assets/curriculo.pdf",
+  en: "portifolio/src/assets/curriculo-en.pdf",
+};
 const MAX_BASE64_LENGTH = 10 * 1024 * 1024; // ~7.5MB de PDF decodificado
 
 export default withErrorHandling(async function handler(req: VercelRequest, res: VercelResponse) {
@@ -18,7 +21,12 @@ export default withErrorHandling(async function handler(req: VercelRequest, res:
     return;
   }
 
-  const { fileBase64 } = req.body ?? {};
+  const { fileBase64, lang = "pt" } = req.body ?? {};
+  const resumePath = RESUME_PATHS[lang];
+  if (!resumePath) {
+    res.status(400).json({ error: "lang must be pt or en" });
+    return;
+  }
   if (typeof fileBase64 !== "string" || fileBase64.length === 0) {
     res.status(400).json({ error: "Missing fileBase64" });
     return;
@@ -31,11 +39,11 @@ export default withErrorHandling(async function handler(req: VercelRequest, res:
   const client = createGitHubClient();
 
   await withGitHubErrorHandling(res, async () => {
-    const current = await client.readFile(RESUME_PATH);
+    const current = await client.readFile(resumePath);
     await client.writeFile({
-      path: RESUME_PATH,
+      path: resumePath,
       content: fileBase64,
-      message: "chore: update resume via admin",
+      message: `chore: update resume (${lang}) via admin`,
       sha: current?.sha,
       encoding: "base64",
     });

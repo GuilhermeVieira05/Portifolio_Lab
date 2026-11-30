@@ -32,11 +32,14 @@ export const AdminLogin: React.FC = () => {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        bgcolor: "background.default",
         px: 2,
+        position: "relative",
+        overflow: "clip",
       }}
     >
-      <Container maxWidth="xs" disableGutters>
+      <div className="glow g1" />
+      <div className="glow g2" />
+      <Container maxWidth="xs" disableGutters sx={{ position: "relative" }}>
         <Paper
           elevation={0}
           component="form"
@@ -47,10 +50,9 @@ export const AdminLogin: React.FC = () => {
             flexDirection: "column",
             alignItems: "center",
             gap: 2.5,
-            border: "1px solid rgba(255,255,255,0.08)",
           }}
         >
-          <Avatar sx={{ bgcolor: "primary.main", width: 48, height: 48 }}>
+          <Avatar sx={{ background: "linear-gradient(135deg,#7C5CFF,#22A8E8)", color: "#fff", width: 48, height: 48 }}>
             <LockOutlinedIcon />
           </Avatar>
 

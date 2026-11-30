@@ -1,8 +1,74 @@
 [
-  { "iconName": "Language", "title": { "pt": "Criação de Sites", "en": "Website Creation" }, "description": { "pt": "Sites institucionais modernos, responsivos e otimizados para sua empresa", "en": "Modern, responsive, and optimized institutional websites for your company" } },
-  { "iconName": "RocketLaunch", "title": { "pt": "Landing Pages", "en": "Landing Pages" }, "description": { "pt": "Páginas de conversão otimizadas para aumentar suas vendas e leads", "en": "Conversion-optimized pages to increase your sales and leads" } },
-  { "iconName": "ShoppingCart", "title": { "pt": "E-commerces", "en": "E-commerce" }, "description": { "pt": "Lojas virtuais completas com sistema de pagamentos e gestão de produtos", "en": "Complete online stores with payment system and product management" } },
-  { "iconName": "Link", "title": { "pt": "Link na Bio", "en": "Link in Bio" }, "description": { "pt": "Páginas personalizadas para centralizar todos seus links e redes sociais", "en": "Custom pages to centralize all your links and social media" } },
-  { "iconName": "Build", "title": { "pt": "Manutenção", "en": "Maintenance" }, "description": { "pt": "Suporte técnico, atualizações e melhorias contínuas para seu site", "en": "Technical support, updates, and continuous improvements for your website" } },
-  { "iconName": "Extension", "title": { "pt": "Projeto Personalizado", "en": "Custom Project" }, "description": { "pt": "Soluções sob medida para necessidades específicas do seu negócio", "en": "Tailor-made solutions for your business's specific needs" } }
+  {
+    "iconName": "Language",
+    "image": "/3d/ico1.png",
+    "title": {
+      "pt": "Site institucional",
+      "en": "Business website"
+    },
+    "description": {
+      "pt": "Responsivo, rápido e pensado para passar confiança. Ideal para ser encontrado e receber mais contatos.",
+      "en": "Responsive, fast and built to inspire trust. Ideal to get found and receive more inquiries."
+    }
+  },
+  {
+    "iconName": "ShoppingCart",
+    "image": "/3d/ico2.png",
+    "title": {
+      "pt": "Loja online",
+      "en": "Online store"
+    },
+    "description": {
+      "pt": "Catálogo, carrinho, pagamento e painel para gerir produtos e pedidos.",
+      "en": "Catalog, cart, payment and a panel to manage products and orders."
+    }
+  },
+  {
+    "iconName": "Build",
+    "image": "/3d/ico3.png",
+    "title": {
+      "pt": "Sistema sob medida",
+      "en": "Custom system"
+    },
+    "description": {
+      "pt": "Gestão, relatórios e painéis que substituem planilhas e tiram trabalho manual do seu time.",
+      "en": "Management, reports and dashboards that replace spreadsheets and remove manual work from your team."
+    }
+  },
+  {
+    "iconName": "Hub",
+    "image": "/3d/ico4.png",
+    "title": {
+      "pt": "Automações com n8n",
+      "en": "Automations with n8n"
+    },
+    "description": {
+      "pt": "Conecto planilhas, CRM, WhatsApp e e-mail e automatizo as tarefas repetitivas do seu dia.",
+      "en": "I connect spreadsheets, CRM, WhatsApp and e-mail and automate the repetitive tasks of your day."
+    }
+  },
+  {
+    "iconName": "SmartToy",
+    "image": "/3d/ico5.png",
+    "title": {
+      "pt": "Agentes de IA",
+      "en": "AI agents"
+    },
+    "description": {
+      "pt": "Assistentes que atendem clientes, qualificam contatos e executam tarefas, com OpenAI, Gemini e LangChain.",
+      "en": "Assistants that serve customers, qualify leads and run tasks, with OpenAI, Gemini and LangChain."
+    }
+  },
+  {
+    "iconName": "Storage",
+    "image": "/3d/ico6.png",
+    "title": {
+      "pt": "IA com seus documentos (RAG)",
+      "en": "AI on your documents (RAG)"
+    },
+    "description": {
+      "pt": "Uma IA que responde com base nos seus contratos, manuais e históricos, mostrando de onde tirou a resposta.",
+      "en": "An AI that answers from your contracts, manuals and records, showing where the answer came from."
+    }
+  }
 ]

@@ -1,98 +1,63 @@
-import React, { useEffect, useState } from "react";
-import { Box, Typography, Button, TextField, MenuItem, IconButton, Paper, Alert, Divider, Avatar } from "@mui/material";
-import DeleteIcon from "@mui/icons-material/Delete";
-import AddIcon from "@mui/icons-material/Add";
-import SaveIcon from "@mui/icons-material/Save";
-import { useAdminResource } from "./hooks/useAdminResource";
-import { useSaveFeedback } from "./hooks/useSaveFeedback";
-import { AdminLayout } from "./AdminLayout";
+import React from "react";
+import { Box, TextField, MenuItem, Avatar } from "@mui/material";
+import { ResourceEditor } from "./components/ResourceEditor";
 import { LocalizedTextField } from "./components/LocalizedTextField";
 import type { ServiceItem } from "../../Types/ServiceType";
+import type { TextItem } from "../../Types/TextItem";
 import { serviceIconRegistry } from "../../lib/iconRegistry";
 
-const EMPTY: ServiceItem = { iconName: "Language", title: { pt: "", en: "" }, description: { pt: "", en: "" } };
+// artes 3D que já existem em /public/3d (o admin pode apontar para qualquer caminho)
+const ART = [1, 2, 3, 4, 5, 6].map((n) => ({ label: `Arte 3D ${n}`, value: `/3d/ico${n}.png` }));
 
-export const ServicesAdmin: React.FC = () => {
-  const { items, loading, saving, error, save } = useAdminResource<ServiceItem>("services");
-  const { justSaved, notifySaved } = useSaveFeedback();
-  const [draft, setDraft] = useState<ServiceItem[]>([]);
+const createService = (): ServiceItem => ({ iconName: "Language", title: { pt: "", en: "" }, description: { pt: "", en: "" } });
 
-  useEffect(() => setDraft(items), [items]);
-
-  const updateItem = (index: number, next: ServiceItem) => {
-    setDraft((prev) => prev.map((item, i) => (i === index ? next : item)));
-  };
-  const removeItem = (index: number) => setDraft((prev) => prev.filter((_, i) => i !== index));
-  const addItem = () => setDraft((prev) => [...prev, { ...EMPTY }]);
-
-  const handleSave = async () => {
-    try {
-      await save(draft);
-      notifySaved();
-    } catch {
-      // error state is already set by useAdminResource
-    }
-  };
-
-  return (
-    <AdminLayout title="Serviços">
-      {loading ? (
-        <Typography color="text.secondary">Carregando...</Typography>
-      ) : (
-        <Box sx={{ display: "flex", flexDirection: "column", gap: 3 }}>
-          {error && <Alert severity="error">{error}</Alert>}
-          {justSaved && <Alert severity="success">Alterações salvas.</Alert>}
-
-          {draft.length === 0 && (
-            <Typography color="text.secondary">Nenhum serviço cadastrado ainda.</Typography>
-          )}
-
-          {draft.map((item, index) => {
-            const Icon = serviceIconRegistry[item.iconName];
-            return (
-              <Paper key={index} sx={{ p: 3, border: "1px solid rgba(255,255,255,0.08)" }}>
-                <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: "center", mb: 2 }}>
-                  <Box sx={{ display: "flex", alignItems: "center", gap: 2 }}>
-                    <Avatar sx={{ bgcolor: "primary.main", color: "#0b0b0d" }}>
-                      {Icon && <Icon />}
-                    </Avatar>
-                    <TextField
-                      select
-                      label="Ícone"
-                      value={item.iconName}
-                      onChange={(e) => updateItem(index, { ...item, iconName: e.target.value })}
-                      sx={{ minWidth: 200 }}
-                    >
-                      {Object.keys(serviceIconRegistry).map((name) => (
-                        <MenuItem key={name} value={name}>{name}</MenuItem>
-                      ))}
-                    </TextField>
-                  </Box>
-                  <IconButton onClick={() => removeItem(index)} aria-label="remover serviço" color="error">
-                    <DeleteIcon />
-                  </IconButton>
-                </Box>
-
-                <Box sx={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                  <LocalizedTextField label="Título" value={item.title} onChange={(v) => updateItem(index, { ...item, title: v })} />
-                  <LocalizedTextField label="Descrição" value={item.description} onChange={(v) => updateItem(index, { ...item, description: v })} multiline />
-                </Box>
-              </Paper>
-            );
-          })}
-
-          <Divider sx={{ borderColor: "rgba(255,255,255,0.08)" }} />
-
-          <Box sx={{ display: "flex", gap: 2, flexWrap: "wrap" }}>
-            <Button variant="outlined" startIcon={<AddIcon />} onClick={addItem}>
-              Adicionar serviço
-            </Button>
-            <Button variant="contained" startIcon={<SaveIcon />} disabled={saving} onClick={handleSave}>
-              {saving ? "Salvando..." : "Salvar alterações"}
-            </Button>
+export const ServicesAdmin: React.FC = () => (
+  <ResourceEditor<ServiceItem>
+    resource="services"
+    title="Serviços"
+    itemName="serviço"
+    createItem={createService}
+    renderItem={(item, update) => {
+      const Icon = serviceIconRegistry[item.iconName];
+      return (
+        <>
+          <Box sx={{ display: "flex", alignItems: "center", gap: 2, flexWrap: "wrap" }}>
+            {item.image ? <Box component="img" src={item.image} alt="" sx={{ width: 64, height: 56, objectFit: "contain" }} /> : <Avatar sx={{ bgcolor: "primary.main" }}>{Icon && <Icon />}</Avatar>}
+            <TextField select label="Ícone (se não tiver arte 3D)" value={item.iconName} onChange={(e) => update({ ...item, iconName: e.target.value })} sx={{ minWidth: 230 }}>
+              {Object.keys(serviceIconRegistry).map((n) => <MenuItem key={n} value={n}>{n}</MenuItem>)}
+            </TextField>
+            <TextField select label="Arte 3D" value={ART.some((a) => a.value === item.image) ? item.image : ""} onChange={(e) => update({ ...item, image: e.target.value || undefined })} sx={{ minWidth: 180 }}>
+              <MenuItem value="">Nenhuma (usar ícone)</MenuItem>
+              {ART.map((a) => <MenuItem key={a.value} value={a.value}>{a.label}</MenuItem>)}
+            </TextField>
           </Box>
-        </Box>
-      )}
-    </AdminLayout>
-  );
-};
+          <LocalizedTextField label="Título" value={item.title} onChange={(v) => update({ ...item, title: v })} />
+          <LocalizedTextField label="Descrição" value={item.description} onChange={(v) => update({ ...item, description: v })} multiline />
+        </>
+      );
+    }}
+  />
+);
+
+const createText = (): TextItem => ({ title: { pt: "", en: "" }, description: { pt: "", en: "" } });
+
+type TextListProps = { resource: "faq" | "process"; title: string; itemName: string; titleLabel: string; descLabel: string };
+
+/** FAQ e Processo têm o mesmo formato (título + descrição), então compartilham a tela. */
+const TextListAdmin: React.FC<TextListProps> = ({ resource, title, itemName, titleLabel, descLabel }) => (
+  <ResourceEditor<TextItem>
+    resource={resource}
+    title={title}
+    itemName={itemName}
+    createItem={createText}
+    renderItem={(item, update) => (
+      <>
+        <LocalizedTextField label={titleLabel} value={item.title} onChange={(v) => update({ ...item, title: v })} />
+        <LocalizedTextField label={descLabel} value={item.description} onChange={(v) => update({ ...item, description: v })} multiline />
+      </>
+    )}
+  />
+);
+
+export const FaqAdmin = () => <TextListAdmin resource="faq" title="Perguntas frequentes" itemName="pergunta" titleLabel="Pergunta" descLabel="Resposta" />;
+export const ProcessAdmin = () => <TextListAdmin resource="process" title="Como funciona" itemName="etapa" titleLabel="Etapa" descLabel="Descrição" />;

@@ -1,106 +1,202 @@
 {
-    "header": {
-        "home": "Home",
-        "sobre": "About",
-        "habilidades": "Skills",
-        "projetos": "Projects",
-        "contato": "Contact"
-    },
-    "home": {
-        "desenvolvedor": "Developer",
-        "btnTexto01": "Download CV",
-        "btnTexto02": "Get in Touch"
-    },
-    "destaquesSecao": {
-        "titulo": "My Highlights",
-        "subtitulo": "See some of my main works here.",
-        "btnTexto": "See all Projects"
-    },
-    "footer": {
-        "navegacao": "Navigation",
-        "conecte": "Contact",
-        "direitos": "All rights reserved."
-    },
-    "projetosSecao": {
-        "titulo": "My Projects",
-        "subtitulo": "See some of my projects here.",
-        "filtros": {
-            "all": "All"
-        }
-    },
-    "sobreSecao": {
-        "titulo": "About Me"
-    },
-    "experienciaSecao": {
-        "titulo": "Experiences",
-        "subtitulo": "See here a little about my journey."
-    },
-    "habilidadesSecao": {
-        "titulo": "My Skills",
-        "subtitulo": "See some of my technical skills here.",
-        "filtros": {
-            "todos": "All",
-            "frontend": "Frontend",
-            "backend": "Backend",
-            "mobile": "Mobile",
-            "database": "Database",
-            "devops": "DevOps",
-            "testing": "Testing",
-            "design": "Design",
-            "tools": "Tools",
-            "outros": "Others"
-        }
-    },
-    "estatisticasSecao": {
-        "titulo": "Statistics",
-        "estatisticas": {
-            "projetos": "Projects",
-            "anos": "Years",
-            "clientes": "Clients",
-            "dedicacao": "Dedication",
-            "satisfacao": "Customer Satisfaction"
-        }
-    },
-    "projetoModal": {
-        "sobre": "About the project",
-        "tecnologias": "Technologies Used",
-        "btnTexto01": "Watch online",
-        "btnTexto02": "See code"
-    },
-    "contatoSecao": {
-        "titulo": "Contacts",
-        "subtitulo": "Did you like what you saw? Reach out through one of these channels.",
-        "cardEmail": {
-            "titulo": "Send your message",
-            "labelNome": "Name",
-            "labelTelefone": "Phone",
-            "labelMensagem": "Message",
-            "btnTexto": "Send Message"
-        },
-        "titulo02": "Connect Through",
-        "alert": "Please fill in all fields to send the message"
-    },
-    "chat": {
-        "titulo": "Personal Assistant",
-        "placeholder": "Type your message...",
-        "mensagemInicial": "Hello! How can I help you today? Ask anything about Guilherme."
-    },
-    "servicosSecao": {
-        "titulo": "My Services",
-        "subtitulo": "Complete solutions to transform your ideas into digital reality."
-    },
-    "projects": {
-        "btnTexto": "See Details",
-        "types": {
-            "sites": "Websites",
-            "landing": "Landing Pages",
-            "apps": "Apps",
-            "ecommerce": "E-Commerce",
-            "others": "Others"
-        },
-        "status":{
-            "inProgress": "In Progress",
-            "done": "Finished"
-        }
+  "header": {
+    "home": "Home",
+    "sobre": "About",
+    "habilidades": "Skills",
+    "projetos": "Projects",
+    "contato": "Contact"
+  },
+  "home": {
+    "desenvolvedor": "Developer",
+    "btnTexto01": "Download CV",
+    "btnTexto02": "Get in Touch"
+  },
+  "destaquesSecao": {
+    "titulo": "My Highlights",
+    "subtitulo": "See some of my main works here.",
+    "btnTexto": "See all Projects"
+  },
+  "footer": {
+    "navegacao": "Navigation",
+    "conecte": "Contact",
+    "direitos": "All rights reserved."
+  },
+  "projetosSecao": {
+    "titulo": "My Projects",
+    "subtitulo": "See some of my projects here.",
+    "filtros": {
+      "all": "All"
     }
+  },
+  "sobreSecao": {
+    "titulo": "About Me"
+  },
+  "experienciaSecao": {
+    "titulo": "Experiences",
+    "subtitulo": "See here a little about my journey."
+  },
+  "habilidadesSecao": {
+    "titulo": "My Skills",
+    "subtitulo": "See some of my technical skills here.",
+    "filtros": {
+      "todos": "All",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "database": "Database",
+      "devops": "DevOps",
+      "testing": "Testing",
+      "design": "Design",
+      "tools": "Tools",
+      "outros": "Others"
+    }
+  },
+  "estatisticasSecao": {
+    "titulo": "Statistics",
+    "estatisticas": {
+      "projetos": "Projects",
+      "anos": "Years",
+      "clientes": "Clients",
+      "dedicacao": "Dedication",
+      "satisfacao": "Customer Satisfaction"
+    }
+  },
+  "projetoModal": {
+    "sobre": "About the project",
+    "tecnologias": "Technologies Used",
+    "btnTexto01": "Watch online",
+    "btnTexto02": "See code"
+  },
+  "contatoSecao": {
+    "titulo": "Contacts",
+    "subtitulo": "Did you like what you saw? Reach out through one of these channels.",
+    "cardEmail": {
+      "titulo": "Send your message",
+      "labelNome": "Name",
+      "labelTelefone": "Phone",
+      "labelMensagem": "Message",
+      "btnTexto": "Send Message"
+    },
+    "titulo02": "Connect Through",
+    "alert": "Please fill in all fields to send the message"
+  },
+  "chat": {
+    "titulo": "Personal Assistant",
+    "placeholder": "Type your message...",
+    "mensagemInicial": "Hello! How can I help you today? Ask anything about Guilherme."
+  },
+  "servicosSecao": {
+    "titulo": "My Services",
+    "subtitulo": "Complete solutions to transform your ideas into digital reality."
+  },
+  "projects": {
+    "btnTexto": "See Details",
+    "types": {
+      "sites": "Websites",
+      "landing": "Landing Pages",
+      "apps": "Apps",
+      "ecommerce": "E-Commerce",
+      "others": "Others"
+    },
+    "status": {
+      "inProgress": "In Progress",
+      "done": "Finished"
+    }
+  },
+  "site": {
+    "skip": "Skip to content",
+    "navLabel": "Main",
+    "cta": "Talk to me",
+    "cv": "Download CV",
+    "menu": "Menu",
+    "close": "Close",
+    "avail": "Available for new projects",
+    "h1a": "Your website live,",
+    "h1b": "no headaches.",
+    "lead": "I'm Guilherme, a full stack developer in Belo Horizonte, Brazil. I build custom websites, stores, systems and AI automations for small businesses, from first sketch to launch.",
+    "seeWork": "See projects",
+    "trust": [
+      "No-obligation quote",
+      "Delivered in stages",
+      "Portuguese and English"
+    ],
+    "projEy": "Work",
+    "featTitle": "Projects I have shipped",
+    "featAll": "See all",
+    "stackLabel": "Technologies",
+    "svcEy": "Services",
+    "svcTitle": "What I can do for you",
+    "svcIntro": "Timeline and price agreed in the quote, before we start.",
+    "quote": "Get a quote",
+    "prEy": "How it works",
+    "prTitle": "From the first chat to launch",
+    "faqEy": "FAQ",
+    "faqTitle": "Frequently asked questions",
+    "ctaTitle": "Ready to launch your idea?",
+    "ctaText": "Message me on WhatsApp and tell me what you need. I reply with a plan and a quote.",
+    "wa": "Message on WhatsApp",
+    "mailBtn": "Send e-mail",
+    "projTitle": "Projects",
+    "projLead": "Management systems, websites and AI tools.",
+    "filterLabel": "Filter",
+    "all": "All",
+    "see": "View on GitHub",
+    "aboutEy": "About me",
+    "aboutTitle": "Full stack with AI and automation",
+    "photoAlt": "Photo of Guilherme Vieira",
+    "photoCap": "Belo Horizonte, Brazil",
+    "expTitle": "Experience",
+    "eduTitle": "Education",
+    "volTitle": "Volunteering",
+    "skEy": "Skills",
+    "skillsTitle": "Tools I use",
+    "skillsLead": "From front-end to deploy, with AI where it really helps.",
+    "cEy": "Contact",
+    "cTitle": "Let's talk?",
+    "cLead": "The fastest way is WhatsApp. Or write here if you prefer.",
+    "fName": "Name",
+    "fMsg": "Message",
+    "send": "Send message",
+    "phName": "Your name…",
+    "phMail": "voce@empresa.com…",
+    "phMsg": "Tell me about the project and timeline…",
+    "footTag": "Full stack developer · Belo Horizonte, Brazil",
+    "footPages": "Pages",
+    "footContact": "Contact",
+    "nav": {
+      "home": "Home",
+      "projects": "Projects",
+      "about": "About",
+      "skills": "Skills",
+      "contact": "Contact"
+    },
+    "email": "E-mail",
+    "now": "present",
+    "expected": "expected",
+    "sending": "Sending…",
+    "sent": "Message sent. I will reply soon.",
+    "error": "Could not send. Try WhatsApp or e-mail.",
+    "required": "Please fill in name, e-mail and message.",
+    "fPhone": "Phone (optional)",
+    "rights": "All rights reserved.",
+    "types": {
+      "Sistemas": "Systems",
+      "Sites": "Websites",
+      "IA": "AI",
+      "Loja online": "Online store",
+      "Outros": "Other"
+    },
+    "categories": {
+      "Frontend": "Front-end",
+      "Backend": "Back-end",
+      "Mobile": "Mobile",
+      "Database": "Data",
+      "DevOps": "Cloud and DevOps",
+      "Testing": "Testing",
+      "Design": "Design",
+      "Tools": "Tools",
+      "Outros": "Other"
+    },
+    "linkWeb": "View site"
+  }
 }

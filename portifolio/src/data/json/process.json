@@ -1,0 +1,42 @@
+[
+  {
+    "title": {
+      "pt": "Conversa",
+      "en": "Chat"
+    },
+    "description": {
+      "pt": "Você me conta o que precisa, sem formulário longo.",
+      "en": "You tell me what you need, no long forms."
+    }
+  },
+  {
+    "title": {
+      "pt": "Proposta",
+      "en": "Proposal"
+    },
+    "description": {
+      "pt": "Escopo, prazo e valor combinados em conversa e enviados por escrito.",
+      "en": "Scope, timeline and price agreed in a chat and sent in writing."
+    }
+  },
+  {
+    "title": {
+      "pt": "Entrega por etapas",
+      "en": "Staged delivery"
+    },
+    "description": {
+      "pt": "Você vê e aprova cada parte antes da próxima.",
+      "en": "You see and approve each part before the next."
+    }
+  },
+  {
+    "title": {
+      "pt": "Suporte",
+      "en": "Support"
+    },
+    "description": {
+      "pt": "Ajustes e manutenção depois que está no ar.",
+      "en": "Tweaks and maintenance after launch."
+    }
+  }
+]
