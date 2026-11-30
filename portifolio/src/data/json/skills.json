@@ -1,5 +1,95 @@
 [
   {
+    "id": "claude",
+    "name": "Claude",
+    "iconName": "SiClaude",
+    "category": "IA",
+    "color": "#D97757",
+    "bg": "#2A1710",
+    "ariaLabel": "Claude"
+  },
+  {
+    "id": "anthropicapi",
+    "name": "Anthropic API",
+    "iconName": "SiAnthropic",
+    "category": "IA",
+    "color": "#D4A27F",
+    "bg": "#2A1F14",
+    "ariaLabel": "Anthropic API"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "iconName": "SiOpenai",
+    "category": "IA",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "OpenAI"
+  },
+  {
+    "id": "google-gemini",
+    "name": "Google Gemini",
+    "iconName": "SiGooglegemini",
+    "category": "IA",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Gemini"
+  },
+  {
+    "id": "langchain",
+    "name": "Langchain",
+    "iconName": "SiLangchain",
+    "category": "IA",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "Langchain"
+  },
+  {
+    "id": "rag",
+    "name": "RAG",
+    "iconName": "BiVector",
+    "category": "IA",
+    "color": "#7C5CFF",
+    "bg": "#171233",
+    "ariaLabel": "RAG"
+  },
+  {
+    "id": "chromadb",
+    "name": "ChromaDB",
+    "iconName": "BiVector",
+    "category": "IA",
+    "color": "#000000",
+    "bg": "#EEEEEE",
+    "ariaLabel": "ChromaDB"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "iconName": "SiN8N",
+    "category": "IA",
+    "color": "#EA4B71",
+    "bg": "#2A0F18",
+    "ariaLabel": "n8n"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "iconName": "SiHuggingface",
+    "category": "IA",
+    "color": "#FFD21E",
+    "bg": "#2A2408",
+    "ariaLabel": "Hugging Face"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "iconName": "SiOllama",
+    "category": "IA",
+    "color": "#FFFFFF",
+    "bg": "#1A1A22",
+    "ariaLabel": "Ollama"
+  },
+  {
     "id": "react",
     "name": "React",
     "iconName": "SiReact",
@@ -162,15 +252,6 @@
     "ariaLabel": "MongoDB"
   },
   {
-    "id": "chromadb",
-    "name": "ChromaDB",
-    "iconName": "BiVector",
-    "category": "Database",
-    "color": "#000000",
-    "bg": "#EEEEEE",
-    "ariaLabel": "ChromaDB"
-  },
-  {
     "id": "neo4j",
     "name": "Neo4j",
     "iconName": "SiNeo4J",
@@ -297,33 +378,6 @@
     "ariaLabel": "GitHub"
   },
   {
-    "id": "langchain",
-    "name": "Langchain",
-    "iconName": "SiLangchain",
-    "category": "Tools",
-    "color": "#000000",
-    "bg": "#EEEEEE",
-    "ariaLabel": "Langchain"
-  },
-  {
-    "id": "openai",
-    "name": "OpenAI",
-    "iconName": "SiOpenai",
-    "category": "Tools",
-    "color": "#000000",
-    "bg": "#EEEEEE",
-    "ariaLabel": "OpenAI"
-  },
-  {
-    "id": "google-gemini",
-    "name": "Google Gemini",
-    "iconName": "SiGooglegemini",
-    "category": "Tools",
-    "color": "#000000",
-    "bg": "#EEEEEE",
-    "ariaLabel": "Gemini"
-  },
-  {
     "id": "vite",
     "name": "Vite",
     "iconName": "SiVite",
@@ -385,15 +439,6 @@
     "color": "#009688",
     "bg": "#06231F",
     "ariaLabel": "FastAPI"
-  },
-  {
-    "id": "n8n",
-    "name": "n8n",
-    "iconName": "SiN8N",
-    "category": "Tools",
-    "color": "#EA4B71",
-    "bg": "#2A0F18",
-    "ariaLabel": "n8n"
   },
   {
     "id": "mysql",

@@ -18,7 +18,7 @@ export const KNOWN_SKILL_ICON_NAMES = new Set<string>([
   "SiMui", "SiFigma", "SiVite", "SiExpo", "SiLinux", "SiVercel", "SiLangchain", "SiPython",
   "SiOpenai", "SiGooglegemini", "SiPhp", "SiDjango", "SiSpringboot", "SiRabbitmq",
   "SiPytest", "SiNeo4J", "SiTerraform", "SiDart", "SiFlutter",
-  "SiAngular", "SiHtml5", "SiCss3", "SiSass", "SiNestjs", "SiFastapi", "SiN8N", "SiMysql", "SiRedis", "SiGrafana", "SiK6", "SiJest",
+  "SiAngular", "SiHtml5", "SiCss3", "SiSass", "SiNestjs", "SiFastapi", "SiN8N", "SiMysql", "SiRedis", "SiGrafana", "SiK6", "SiJest", "SiClaude", "SiAnthropic", "SiHuggingface", "SiOllama",
   "FaAws", "FaGolang", "FaJava",
   "BiVector",
 ]);

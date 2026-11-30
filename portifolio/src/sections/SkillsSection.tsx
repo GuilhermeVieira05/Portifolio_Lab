@@ -4,9 +4,9 @@ import { FilterChips, Section, SectionHead } from "../ui";
 import skillsJson from "../data/json/skills.json";
 import type { SkillData } from "../Types/SkillType";
 import { resolveSkillIcon } from "../lib/iconRegistry";
+import { SKILL_CATEGORIES } from "../lib/skillCategories";
 
 const ALL = "__all__";
-const ORDER = ["Frontend", "Backend", "Mobile", "Database", "DevOps", "Testing", "Design", "Tools", "Outros"];
 
 export function SkillsSection() {
   const { t } = useTranslation();
@@ -14,7 +14,7 @@ export function SkillsSection() {
   const skills = skillsJson as SkillData[];
 
   const groups = useMemo(
-    () => ORDER.map((cat) => ({ cat, items: skills.filter((s) => s.category === cat) })).filter((g) => g.items.length),
+    () => SKILL_CATEGORIES.map((cat) => ({ cat, items: skills.filter((s) => s.category === cat) })).filter((g) => g.items.length),
     [skills],
   );
   const options = [{ value: ALL, label: t("site.all") }, ...groups.map((g) => ({ value: g.cat, label: t(`site.categories.${g.cat}`) }))];

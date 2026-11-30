@@ -76,6 +76,7 @@ export function validateProject(data: unknown): void {
 }
 
 const VALID_SKILL_CATEGORIES = new Set([
+  "IA",
   "Frontend",
   "Backend",
   "Mobile",

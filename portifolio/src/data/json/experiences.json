@@ -23,8 +23,8 @@
   {
     "id": "exp-08",
     "role": {
-      "pt": "CTFL · CT-AI",
-      "en": "CTFL · CT-AI"
+      "pt": "CT-AI · Certified Tester AI Testing",
+      "en": "CT-AI · Certified Tester AI Testing"
     },
     "company": {
       "pt": "ISTQB",
@@ -33,8 +33,29 @@
     "startDate": "2026",
     "finalDate": "2026",
     "description": {
-      "pt": "Certified Tester Foundation Level e Certified Tester AI Testing.",
-      "en": "Certified Tester Foundation Level and Certified Tester AI Testing."
+      "pt": "Certificação ISTQB em testes de sistemas baseados em IA.",
+      "en": "ISTQB certification in testing AI-based systems."
+    },
+    "type": {
+      "pt": "Estudo",
+      "en": "Study"
+    }
+  },
+  {
+    "id": "exp-09",
+    "role": {
+      "pt": "CTFL · Certified Tester Foundation Level",
+      "en": "CTFL · Certified Tester Foundation Level"
+    },
+    "company": {
+      "pt": "ISTQB",
+      "en": "ISTQB"
+    },
+    "startDate": "2026",
+    "finalDate": "2026",
+    "description": {
+      "pt": "Certificação ISTQB de fundamentos de teste de software.",
+      "en": "ISTQB certification in software testing fundamentals."
     },
     "type": {
       "pt": "Estudo",

@@ -3,8 +3,8 @@ import { TextField, MenuItem, Avatar } from "@mui/material";
 import { ResourceEditor } from "./components/ResourceEditor";
 import type { SkillData, SkillCategory } from "../../Types/SkillType";
 import { skillIconRegistry } from "../../lib/iconRegistry";
+import { SKILL_CATEGORIES } from "../../lib/skillCategories";
 
-const CATEGORIES: SkillCategory[] = ["Frontend", "Backend", "Mobile", "Database", "DevOps", "Testing", "Design", "Tools", "Outros"];
 
 const create = (): SkillData => ({ id: `skill-${Date.now()}`, name: "", iconName: "SiReact", category: "Frontend", color: "#36BCF7", bg: "#0B2C3C", ariaLabel: "" });
 
@@ -25,7 +25,7 @@ export const SkillsAdmin: React.FC = () => (
             {Object.keys(skillIconRegistry).map((n) => <MenuItem key={n} value={n}>{n}</MenuItem>)}
           </TextField>
           <TextField select label="Categoria" value={item.category} onChange={(e) => update({ ...item, category: e.target.value as SkillCategory })} sx={{ minWidth: 150 }}>
-            {CATEGORIES.map((c) => <MenuItem key={c} value={c}>{c}</MenuItem>)}
+            {SKILL_CATEGORIES.map((c) => <MenuItem key={c} value={c}>{c}</MenuItem>)}
           </TextField>
           <TextField label="Cor" type="color" value={item.color} onChange={(e) => update({ ...item, color: e.target.value })} sx={{ width: 70 }} />
           <TextField label="Fundo" type="color" value={item.bg.length === 7 ? item.bg : "#000000"} onChange={(e) => update({ ...item, bg: e.target.value })} sx={{ width: 70 }} />

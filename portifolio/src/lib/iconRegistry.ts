@@ -5,7 +5,7 @@ import {
   SiMui, SiFigma, SiVite, SiExpo, SiLinux, SiVercel, SiLangchain, SiPython,
   SiOpenai, SiGooglegemini, SiPhp, SiDjango, SiSpringboot, SiRabbitmq,
   SiPytest, SiNeo4J, SiTerraform, SiDart, SiFlutter,
-  SiAngular, SiHtml5, SiCss3, SiSass, SiNestjs, SiFastapi, SiN8N, SiMysql, SiRedis, SiGrafana, SiK6, SiJest,
+  SiAngular, SiHtml5, SiCss3, SiSass, SiNestjs, SiFastapi, SiN8N, SiMysql, SiRedis, SiGrafana, SiK6, SiJest, SiClaude, SiAnthropic, SiHuggingface, SiOllama,
 } from "react-icons/si";
 import { FaAws, FaGolang, FaJava } from "react-icons/fa6";
 import { BiVector } from "react-icons/bi";
@@ -19,7 +19,7 @@ export const skillIconRegistry: Record<string, ElementType> = {
   SiMui, SiFigma, SiVite, SiExpo, SiLinux, SiVercel, SiLangchain, SiPython,
   SiOpenai, SiGooglegemini, SiPhp, SiDjango, SiSpringboot, SiRabbitmq,
   SiPytest, SiNeo4J, SiTerraform, SiDart, SiFlutter,
-  SiAngular, SiHtml5, SiCss3, SiSass, SiNestjs, SiFastapi, SiN8N, SiMysql, SiRedis, SiGrafana, SiK6, SiJest,
+  SiAngular, SiHtml5, SiCss3, SiSass, SiNestjs, SiFastapi, SiN8N, SiMysql, SiRedis, SiGrafana, SiK6, SiJest, SiClaude, SiAnthropic, SiHuggingface, SiOllama,
   FaAws, FaGolang, FaJava,
   BiVector,
 };
