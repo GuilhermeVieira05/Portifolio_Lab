@@ -68,3 +68,4 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);f
 .site a{text-decoration:none}.site a.lk,.site a.brand{color:var(--mu)}.site a.brand,.site a.lk.on{color:var(--tx)}.site a.lk:hover{color:var(--tx)}.site a.lnk:hover,.site .pb .acts a:hover{text-decoration:underline}
 .brand{white-space:nowrap}@media(max-width:720px){.brand{font-size:16px;padding-right:6px;gap:8px}.nav-in{padding-left:14px}}
 .site .lk{display:inline-flex;align-items:center;justify-content:center;line-height:1}.site .lg{display:inline-flex;align-items:center;justify-content:center}
+.site .brand-logo{width:28px;height:28px;border-radius:8px;display:block}

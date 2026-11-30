@@ -14,7 +14,7 @@ export function Nav() {
     <header className="nav">
       <div className="nav-in">
         <Link className="brand" to="/" onClick={() => setOpen(false)}>
-          <span className="dot" />
+          <img className="brand-logo" src="/logo.svg" alt="" width={28} height={28} />
           {userData.name}
         </Link>
         <nav id="menu" aria-label={t("site.navLabel")} className={`links${open ? " open" : ""}`}>

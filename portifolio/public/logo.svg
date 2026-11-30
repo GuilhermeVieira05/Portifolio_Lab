@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Guilherme Vieira">
+  <defs>
+    <linearGradient id="g" x1="90" y1="90" x2="430" y2="430" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9B84FF"/><stop offset=".5" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="b" cx=".25" cy=".15" r="1"><stop offset="0" stop-color="#2A1F6B"/><stop offset=".55" stop-color="#0E0E1C"/><stop offset="1" stop-color="#07070C"/></radialGradient>
+    <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#b)"/>
+  <rect x="2" y="2" width="508" height="508" rx="114" fill="none" stroke="url(#e)" stroke-width="3"/>
+  <path d="M357 171A132 132 0 1 0 388 256" fill="none" stroke="url(#g)" stroke-width="58"/>
+  <rect x="262" y="227" width="155" height="58" fill="url(#g)"/>
+  <circle cx="380" cy="146" r="25" fill="#22D3EE"/>
+</svg>
