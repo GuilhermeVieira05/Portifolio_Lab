@@ -83,3 +83,23 @@ export async function uploadProjectMedia(
   });
   return parseJsonOrThrow(response);
 }
+
+export type Ranked = { key: string; count: number };
+export type AnalyticsReport =
+  | { configured: false }
+  | {
+      configured: true;
+      days: { date: string; views: number; visitors: number; clicks: number }[];
+      totals: { views: number; visitors: number; clicks: number; contacts: number };
+      pages: Ranked[];
+      clicks: Ranked[];
+      clickPlaces: Ranked[];
+      referrers: Ranked[];
+      countries: Ranked[];
+      devices: Ranked[];
+    };
+
+export async function fetchAnalytics(days: 7 | 30 | 90): Promise<AnalyticsReport> {
+  const response = await fetch(`/api/admin/analytics?days=${days}`, { credentials: "include" });
+  return (await parseJsonOrThrow(response)) as AnalyticsReport;
+}

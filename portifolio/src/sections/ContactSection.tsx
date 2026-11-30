@@ -32,7 +32,7 @@ export function ContactSection() {
   };
 
   return (
-    <Section>
+    <Section from="contato">
       <div className="ct">
         <div>
           <p className="eyebrow">{t("site.cEy")}</p>

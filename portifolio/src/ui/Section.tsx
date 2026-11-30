@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
 
-type SectionProps = { id?: string; children: ReactNode };
+type SectionProps = { id?: string; /** Nome da seção nas métricas de clique. */ from?: string; children: ReactNode };
 
 /** Casca padrão de seção (espaçamento + largura máxima). */
-export function Section({ id, children }: SectionProps) {
+export function Section({ id, from, children }: SectionProps) {
   return (
-    <section className="sec" id={id}>
+    <section className="sec" id={id} data-from={from}>
       <div className="in">{children}</div>
     </section>
   );

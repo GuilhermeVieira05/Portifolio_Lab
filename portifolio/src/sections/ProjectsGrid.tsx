@@ -19,7 +19,7 @@ export function ProjectsGrid() {
   const shown = filter === ALL ? projects : projects.filter((p) => p.type === filter);
 
   return (
-    <Section>
+    <Section from="projetos">
       <SectionHead level={1} eyebrow={t("site.projEy")} title={t("site.projTitle")} lead={t("site.projLead")} />
       <FilterChips label={t("site.filterLabel")} options={options} value={filter} onChange={setFilter} />
       <div className="pg">

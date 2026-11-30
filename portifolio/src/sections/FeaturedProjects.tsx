@@ -8,7 +8,7 @@ export function FeaturedProjects() {
   const { t } = useTranslation();
   const featured = (projectsJson as CardType[]).filter((p) => p.highlight);
   return (
-    <Section>
+    <Section from="projetos">
       <SectionHead
         eyebrow={t("site.projEy")}
         title={t("site.featTitle")}
