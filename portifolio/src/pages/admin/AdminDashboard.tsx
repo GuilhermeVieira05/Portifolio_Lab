@@ -5,6 +5,8 @@ import FolderCopyIcon from "@mui/icons-material/FolderCopy";
 import BuildCircleIcon from "@mui/icons-material/BuildCircle";
 import DesignServicesIcon from "@mui/icons-material/DesignServices";
 import PersonIcon from "@mui/icons-material/Person";
+import QuizIcon from "@mui/icons-material/Quiz";
+import RouteIcon from "@mui/icons-material/Route";
 import { useNavigate } from "react-router-dom";
 import { AdminLayout } from "./AdminLayout";
 
@@ -13,7 +15,9 @@ const SECTIONS = [
   { key: "projects", label: "Projetos", description: "Cards do portfólio", icon: FolderCopyIcon },
   { key: "skills", label: "Skills", description: "Tecnologias e ferramentas", icon: BuildCircleIcon },
   { key: "services", label: "Serviços", description: "O que você oferece", icon: DesignServicesIcon },
-  { key: "user", label: "Dados pessoais", description: "Bio, contato e currículo", icon: PersonIcon },
+  { key: "process", label: "Como funciona", description: "Etapas do processo de trabalho", icon: RouteIcon },
+  { key: "faq", label: "Perguntas frequentes", description: "Dúvidas e respostas", icon: QuizIcon },
+  { key: "user", label: "Dados pessoais", description: "Bio, contato e currículos (PT e EN)", icon: PersonIcon },
 ];
 
 export const AdminDashboard: React.FC = () => {
@@ -35,12 +39,12 @@ export const AdminDashboard: React.FC = () => {
         {SECTIONS.map((section) => {
           const Icon = section.icon;
           return (
-            <Card key={section.key} sx={{ border: "1px solid rgba(255,255,255,0.08)" }}>
+            <Card key={section.key}>
               <CardActionArea
                 onClick={() => navigate(`/admin/${section.key}`)}
                 sx={{ display: "flex", alignItems: "center", justifyContent: "flex-start", p: 2, gap: 2 }}
               >
-                <Avatar sx={{ bgcolor: "primary.main", color: "#0b0b0d" }}>
+                <Avatar sx={{ background: "linear-gradient(135deg,#7C5CFF,#22A8E8)", color: "#fff" }}>
                   <Icon />
                 </Avatar>
                 <CardContent sx={{ p: "0 !important" }}>

@@ -29,11 +29,12 @@ function requireNonEmptyString(value: unknown, field: string): void {
   }
 }
 
-const MONTH_YEAR_RE = /^(0[1-9]|1[0-2])\/\d{4}$/;
+// "MM/YYYY" ou só "YYYY" (quando o mês não importa)
+const MONTH_YEAR_RE = /^((0[1-9]|1[0-2])\/)?\d{4}$/;
 
 function requireMonthYear(value: unknown, field: string): void {
   if (typeof value !== "string" || !MONTH_YEAR_RE.test(value)) {
-    throw new ValidationError(`${field} must be in MM/YYYY format`);
+    throw new ValidationError(`${field} must be in MM/YYYY or YYYY format`);
   }
 }
 
@@ -75,6 +76,7 @@ export function validateProject(data: unknown): void {
 }
 
 const VALID_SKILL_CATEGORIES = new Set([
+  "IA",
   "Frontend",
   "Backend",
   "Mobile",
@@ -110,6 +112,17 @@ export function validateService(data: unknown): void {
   if (typeof d.iconName === "string" && !KNOWN_SERVICE_ICON_NAMES.has(d.iconName)) {
     throw new ValidationError(`iconName "${d.iconName}" is not a recognized service icon`);
   }
+  if (d.image !== undefined && typeof d.image !== "string") {
+    throw new ValidationError("image must be a string when provided");
+  }
+  requireLocalizedText(d.title, "title");
+  requireLocalizedText(d.description, "description");
+}
+
+/** FAQ e etapas do processo: só título + descrição localizados. */
+export function validateTextItem(data: unknown): void {
+  const d = asRecord(data, "item");
+
   requireLocalizedText(d.title, "title");
   requireLocalizedText(d.description, "description");
 }

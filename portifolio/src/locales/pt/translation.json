@@ -1,106 +1,203 @@
 {
-    "header": {
-        "home": "Home",
-        "sobre": "Sobre",
-        "habilidades": "Habilidades",
-        "projetos": "Projetos",
-        "contato": "Contato"
-    },
-    "home": {
-        "desenvolvedor": "Desenvolvedor",
-        "btnTexto01": "Baixar Currículo",
-        "btnTexto02": "Entrar em Contato"
-    },
-    "destaquesSecao": {
-        "titulo": "Meus Destaques",
-        "subtitulo": "Veja aqui alguns dos meus principais trabalhos.",
-        "btnTexto": "Ver Todos os Projetos"
-    },
-    "footer": {
-        "navegacao": "Navegação",
-        "conecte": "Conecte-se",
-        "direitos": "Todos os direitos reservados."
-    },
-    "projetosSecao": {
-        "titulo": "Meus Projetos",
-        "subtitulo": "Veja aqui um pouco dos meus projetos.",
-        "filtros": {
-            "all": "Todos"
-        }
-    },
-    "sobreSecao": {
-        "titulo": "Sobre Mim"
-    },
-    "experienciaSecao": {
-        "titulo": "Experiências",
-        "subtitulo": "Veja aqui um pouco sobre a minha jornada."
-    },
-    "habilidadesSecao": {
-        "titulo": "Minhas Habilidades",
-        "subtitulo": "Veja aqui um pouco das minhas habilidades técnicas.",
-        "filtros": {
-            "todos": "Todos",
-            "frontend": "Frontend",
-            "backend": "Backend",
-            "mobile": "Mobile",
-            "database": "Database",
-            "devops": "DevOps",
-            "testing": "Testing",
-            "design": "Design",
-            "tools": "Tools",
-            "outros": "Outros"
-        }
-    },
-    "estatisticasSecao": {
-        "titulo": "Estatísticas",
-        "estatisticas": {
-            "projetos": "Projetos",
-            "anos": "Anos",
-            "clientes": "Clientes",
-            "dedicacao": "Dedicação",
-            "satisfacao": "Satisfação do Cliente"
-        }
-    },
-    "projetoModal": {
-        "sobre": "Sobre o Projeto",
-        "tecnologias": "Tecnologias Utilizadas",
-        "btnTexto01": "Ver Online",
-        "btnTexto02": "Ver Código"
-    },
-    "contatoSecao": {
-        "titulo": "Contatos",
-        "subtitulo": "Gostou do que viu? Me chame por um desses canais.",
-        "cardEmail": {
-            "titulo": "Envie sua mensagem",
-            "labelNome": "Nome",
-            "labelTelefone": "Telefone",
-            "labelMensagem": "Mensagem",
-            "btnTexto": "Enviar Mensagem"
-        },
-        "titulo02": "Conecte-se Por",
-        "alert": "Por Favor preencha todas os campos para enviar a mensagem"
-    },
-    "chat": {
-        "titulo": "Assistente Pessoal",
-        "placeholder": "Digite sua mensagem...",
-        "mensagemInicial": "Olá! Como posso ajudar hoje? Pergunte qualquer coisa sobre o Guilherme."
-    },
-    "servicosSecao": {
-        "titulo": "Meus Serviços",
-        "subtitulo": "Soluções completas para transformar suas ideias em realidade digital."
-    },
-    "projects": {
-        "btnTexto": "Ver Detalhes",
-        "types": {
-            "sites": "Sites",
-            "landing": "Landing Pages",
-            "apps": "Aplicativos",
-            "ecommerce": "E-Commerce",
-            "others": "Outros"
-        },
-        "status":{
-            "inProgress": "Em Andamento",
-            "done": "Finalizado"
-        }
+  "header": {
+    "home": "Home",
+    "sobre": "Sobre",
+    "habilidades": "Habilidades",
+    "projetos": "Projetos",
+    "contato": "Contato"
+  },
+  "home": {
+    "desenvolvedor": "Desenvolvedor",
+    "btnTexto01": "Baixar Currículo",
+    "btnTexto02": "Entrar em Contato"
+  },
+  "destaquesSecao": {
+    "titulo": "Meus Destaques",
+    "subtitulo": "Veja aqui alguns dos meus principais trabalhos.",
+    "btnTexto": "Ver Todos os Projetos"
+  },
+  "footer": {
+    "navegacao": "Navegação",
+    "conecte": "Conecte-se",
+    "direitos": "Todos os direitos reservados."
+  },
+  "projetosSecao": {
+    "titulo": "Meus Projetos",
+    "subtitulo": "Veja aqui um pouco dos meus projetos.",
+    "filtros": {
+      "all": "Todos"
     }
+  },
+  "sobreSecao": {
+    "titulo": "Sobre Mim"
+  },
+  "experienciaSecao": {
+    "titulo": "Experiências",
+    "subtitulo": "Veja aqui um pouco sobre a minha jornada."
+  },
+  "habilidadesSecao": {
+    "titulo": "Minhas Habilidades",
+    "subtitulo": "Veja aqui um pouco das minhas habilidades técnicas.",
+    "filtros": {
+      "todos": "Todos",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "database": "Database",
+      "devops": "DevOps",
+      "testing": "Testing",
+      "design": "Design",
+      "tools": "Tools",
+      "outros": "Outros"
+    }
+  },
+  "estatisticasSecao": {
+    "titulo": "Estatísticas",
+    "estatisticas": {
+      "projetos": "Projetos",
+      "anos": "Anos",
+      "clientes": "Clientes",
+      "dedicacao": "Dedicação",
+      "satisfacao": "Satisfação do Cliente"
+    }
+  },
+  "projetoModal": {
+    "sobre": "Sobre o Projeto",
+    "tecnologias": "Tecnologias Utilizadas",
+    "btnTexto01": "Ver Online",
+    "btnTexto02": "Ver Código"
+  },
+  "contatoSecao": {
+    "titulo": "Contatos",
+    "subtitulo": "Gostou do que viu? Me chame por um desses canais.",
+    "cardEmail": {
+      "titulo": "Envie sua mensagem",
+      "labelNome": "Nome",
+      "labelTelefone": "Telefone",
+      "labelMensagem": "Mensagem",
+      "btnTexto": "Enviar Mensagem"
+    },
+    "titulo02": "Conecte-se Por",
+    "alert": "Por Favor preencha todas os campos para enviar a mensagem"
+  },
+  "chat": {
+    "titulo": "Assistente Pessoal",
+    "placeholder": "Digite sua mensagem...",
+    "mensagemInicial": "Olá! Como posso ajudar hoje? Pergunte qualquer coisa sobre o Guilherme."
+  },
+  "servicosSecao": {
+    "titulo": "Meus Serviços",
+    "subtitulo": "Soluções completas para transformar suas ideias em realidade digital."
+  },
+  "projects": {
+    "btnTexto": "Ver Detalhes",
+    "types": {
+      "sites": "Sites",
+      "landing": "Landing Pages",
+      "apps": "Aplicativos",
+      "ecommerce": "E-Commerce",
+      "others": "Outros"
+    },
+    "status": {
+      "inProgress": "Em Andamento",
+      "done": "Finalizado"
+    }
+  },
+  "site": {
+    "skip": "Ir para o conteúdo",
+    "navLabel": "Principal",
+    "cta": "Falar comigo",
+    "cv": "Baixar currículo",
+    "menu": "Menu",
+    "close": "Fechar",
+    "avail": "Disponível para novos projetos",
+    "h1a": "Seu site no ar,",
+    "h1b": "sem dor de cabeça.",
+    "lead": "Sou o Guilherme, desenvolvedor full stack em Belo Horizonte. Crio sites, lojas, sistemas e automações com IA sob medida para pequenos negócios, do primeiro rascunho à entrada no ar.",
+    "seeWork": "Ver projetos",
+    "trust": [
+      "Orçamento sem compromisso",
+      "Entrega por etapas",
+      "Atendo em português e inglês"
+    ],
+    "projEy": "Trabalhos",
+    "featTitle": "Projetos que já entreguei",
+    "featAll": "Ver todos",
+    "stackLabel": "Tecnologias",
+    "svcEy": "Serviços",
+    "svcTitle": "O que posso fazer por você",
+    "svcIntro": "Prazo e valor combinados no orçamento, antes de começar.",
+    "quote": "Pedir orçamento",
+    "prEy": "Como funciona",
+    "prTitle": "Do primeiro papo ao site no ar",
+    "faqEy": "Dúvidas",
+    "faqTitle": "Perguntas frequentes",
+    "ctaTitle": "Bora tirar sua ideia do papel?",
+    "ctaText": "Me chame no WhatsApp e conte o que precisa. Respondo com um plano e um orçamento.",
+    "wa": "Chamar no WhatsApp",
+    "mailBtn": "Enviar e-mail",
+    "projTitle": "Projetos",
+    "projLead": "Sistemas de gestão, sites e ferramentas com IA.",
+    "filterLabel": "Filtrar",
+    "all": "Todas",
+    "see": "Ver no GitHub",
+    "aboutEy": "Sobre mim",
+    "aboutTitle": "Full stack com IA e automação",
+    "photoAlt": "Foto de Guilherme Vieira",
+    "photoCap": "Belo Horizonte, Brasil",
+    "expTitle": "Experiência",
+    "eduTitle": "Formação",
+    "volTitle": "Voluntariado",
+    "skEy": "Habilidades",
+    "skillsTitle": "Ferramentas que uso",
+    "skillsLead": "Do front-end ao deploy, com IA onde ela ajuda de verdade.",
+    "cEy": "Contato",
+    "cTitle": "Vamos conversar?",
+    "cLead": "O jeito mais rápido é o WhatsApp. Se preferir, escreva aqui.",
+    "fName": "Nome",
+    "fMsg": "Mensagem",
+    "send": "Enviar mensagem",
+    "phName": "Seu nome…",
+    "phMail": "voce@empresa.com…",
+    "phMsg": "Conte sobre o projeto e o prazo…",
+    "footTag": "Desenvolvedor full stack · Belo Horizonte, Brasil",
+    "footPages": "Páginas",
+    "footContact": "Contato",
+    "nav": {
+      "home": "Início",
+      "projects": "Projetos",
+      "about": "Sobre",
+      "skills": "Habilidades",
+      "contact": "Contato"
+    },
+    "email": "E-mail",
+    "now": "hoje",
+    "expected": "previsto",
+    "sending": "Enviando…",
+    "sent": "Mensagem enviada. Respondo em breve.",
+    "error": "Não consegui enviar. Tente o WhatsApp ou o e-mail.",
+    "required": "Preencha nome, e-mail e mensagem.",
+    "fPhone": "Telefone (opcional)",
+    "rights": "Todos os direitos reservados.",
+    "types": {
+      "Sistemas": "Sistemas",
+      "Sites": "Sites",
+      "IA": "IA",
+      "Loja online": "Loja online",
+      "Outros": "Outros"
+    },
+    "categories": {
+      "Frontend": "Front-end",
+      "Backend": "Back-end",
+      "Mobile": "Mobile",
+      "Database": "Dados",
+      "DevOps": "Nuvem e DevOps",
+      "Testing": "Testes",
+      "Design": "Design",
+      "Tools": "Ferramentas",
+      "Outros": "Outros",
+      "IA": "IA"
+    },
+    "linkWeb": "Ver site"
+  }
 }

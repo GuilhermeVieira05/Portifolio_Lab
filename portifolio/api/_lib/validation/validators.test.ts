@@ -4,6 +4,7 @@ import {
   validateProject,
   validateSkill,
   validateService,
+  validateTextItem,
   validateUser,
   ValidationError,
 } from "./validators";
@@ -38,6 +39,14 @@ describe("validateExperience", () => {
     expect(() => validateExperience({ ...valid, startDate: "2025-01" })).toThrow(
       ValidationError
     );
+  });
+
+  it("accepts a year-only date", () => {
+    expect(() => validateExperience({ ...valid, startDate: "2024", finalDate: "2024" })).not.toThrow();
+  });
+
+  it("rejects a malformed month", () => {
+    expect(() => validateExperience({ ...valid, startDate: "13/2025" })).toThrow(ValidationError);
   });
 
   it("accepts a null finalDate", () => {
@@ -138,5 +147,33 @@ describe("validateUser", () => {
 
   it("rejects caracteristicas that is not an array", () => {
     expect(() => validateUser({ ...valid, caracteristicas: "Fullstack" })).toThrow(ValidationError);
+  });
+});
+
+describe("validateTextItem (FAQ / process)", () => {
+  const valid = { title: { pt: "Quanto custa?", en: "How much?" }, description: { pt: "Depende.", en: "It depends." } };
+
+  it("accepts a localized title and description", () => {
+    expect(() => validateTextItem(valid)).not.toThrow();
+  });
+
+  it("rejects a missing english description", () => {
+    expect(() => validateTextItem({ ...valid, description: { pt: "x" } })).toThrow(ValidationError);
+  });
+
+  it("rejects a non-object", () => {
+    expect(() => validateTextItem(null)).toThrow(ValidationError);
+  });
+});
+
+describe("validateService image", () => {
+  const valid = { iconName: "Language", title: { pt: "a", en: "a" }, description: { pt: "b", en: "b" } };
+
+  it("accepts an optional image path", () => {
+    expect(() => validateService({ ...valid, image: "/3d/ico1.png" })).not.toThrow();
+  });
+
+  it("rejects a non-string image", () => {
+    expect(() => validateService({ ...valid, image: 3 })).toThrow(ValidationError);
   });
 });

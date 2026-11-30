@@ -1,106 +1,288 @@
 [
   {
-    "id": "8",
-    "title": { "pt": "Ajunta", "en": "Ajunta" },
-    "description": { "pt": "A Ajunta é uma rede social criada para valorizar e integrar a cena artística de Contagem. Artistas podem criar perfis, publicar trabalhos, se conectar com outros criadores e descobrir oportunidades locais. O objetivo é fortalecer o ecossistema cultural, facilitar parcerias e dar visibilidade a talentos por meio de portfólios, eventos e interações em comunidade.", "en": "A Ajunta é uma rede social criada para valorizar e integrar a cena artística de Contagem. Artistas podem criar perfis, publicar trabalhos, se conectar com outros criadores e descobrir oportunidades locais. O objetivo é fortalecer o ecossistema cultural, facilitar parcerias e dar visibilidade a talentos por meio de portfólios, eventos e interações em comunidade." },
-    "languages": ["Next.Js", "CSS3", "TypeScript", "GraphQL", "Golang", "PostgreSQL", "Aws", "Docker", "Python", "WebSocket", "API-Gateway", "Tailwind", "RabbitMQ", "Terraform"],
+    "id": "4",
+    "title": {
+      "pt": "G-Agro",
+      "en": "G-Agro"
+    },
+    "description": {
+      "pt": "Sistema para produtores rurais: propriedades, insumos, atividades de cultivo, custos e painéis de desempenho.",
+      "en": "System for farm producers: properties, inputs, crop activities, costs and performance dashboards."
+    },
+    "languages": [
+      "React",
+      "JavaScript",
+      "Java",
+      "SpringBoot",
+      "PostgreSQL"
+    ],
+    "type": "Sistemas",
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/gagro.jpg",
+    "highlight": true,
+    "date": "01/05/2023",
+    "video": "/videos/gagro.mp4"
+  },
+  {
+    "id": "6",
+    "title": {
+      "pt": "Optima",
+      "en": "Optima"
+    },
+    "description": {
+      "pt": "Gestão empresarial com vendas, compras, estoque e financeiro, do pedido à margem de lucro.",
+      "en": "Business management with sales, purchasing, inventory and finance, from order to margin."
+    },
+    "languages": [
+      "Next.Js",
+      "SCSS",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Prisma",
+      "PostgreSQL"
+    ],
+    "type": "Sistemas",
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/optima.jpg",
+    "highlight": true,
+    "date": "01/05/2023",
+    "video": "/videos/optima.mp4"
+  },
+  {
+    "id": "9",
+    "title": {
+      "pt": "Voogle",
+      "en": "Voogle"
+    },
+    "description": {
+      "pt": "Página personalizada e responsiva para um cliente, entregue no prazo combinado.",
+      "en": "Custom responsive page for a client, delivered on the agreed deadline."
+    },
+    "languages": [
+      "React",
+      "Tailwind",
+      "TypeScript"
+    ],
     "type": "Sites",
-    "status": { "pt": "Em Andamento", "en": "In Progress" },
-    "image": "/projectsImages/login-ajunta.png",
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/voogle.jpg",
+    "highlight": true,
+    "date": "01/05/2023",
+    "video": "/videos/voogle.mp4",
+    "gitHubLink": "https://github.com/ProjetoVoogle/Voogle"
+  },
+  {
+    "id": "8",
+    "title": {
+      "pt": "Ajunta",
+      "en": "Ajunta"
+    },
+    "description": {
+      "pt": "Rede social da cena artística de Contagem: perfis, publicações e oportunidades locais.",
+      "en": "Social network for the arts scene in Contagem: profiles, posts and local opportunities."
+    },
+    "languages": [
+      "Next.Js",
+      "CSS3",
+      "TypeScript",
+      "GraphQL",
+      "Golang",
+      "PostgreSQL",
+      "Aws",
+      "Docker",
+      "Python",
+      "WebSocket",
+      "API-Gateway",
+      "Tailwind",
+      "RabbitMQ",
+      "Terraform"
+    ],
+    "type": "Sistemas",
+    "status": {
+      "pt": "Em Andamento",
+      "en": "In Progress"
+    },
+    "image": "/projectsImages/shots/ajunta.jpg",
+    "highlight": false,
     "date": "01/05/2023",
     "siteLink": "https://tinyurl.com/ajuntaa",
     "gitHubLink": "https://github.com/GuilhermeVieira05/pmg-es-2025-2-ti4-3170100-ajunta"
   },
   {
     "id": "1",
-    "title": { "pt": "Tradutor com IA", "en": "Tradutor com IA" },
-    "description": { "pt": "Este projeto é uma aplicação web para tradução de textos entre diferentes idiomas. Feito em React, ele conta com uma interface moderna, responsiva e fácil de usar — funcionando perfeitamente em computadores, tablets e celulares.", "en": "Este projeto é uma aplicação web para tradução de textos entre diferentes idiomas. Feito em React, ele conta com uma interface moderna, responsiva e fácil de usar — funcionando perfeitamente em computadores, tablets e celulares." },
-    "languages": ["React", "TypeScript", "CSS3", "Langchain", "Gemini", "Python", "Fast API", "SQLite"],
-    "type": "Outros",
-    "status": { "pt": "Finalizado", "en": "Finished" },
-    "image": "/projectsImages/tradutor.png",
-    "highlight": true,
+    "title": {
+      "pt": "Tradutor com IA",
+      "en": "AI Translator"
+    },
+    "description": {
+      "pt": "App que traduz textos entre idiomas, com front em React, back em FastAPI e LangChain. Funciona em computador, tablet e celular.",
+      "en": "App that translates text between languages, with a React front end and a FastAPI and LangChain back end. Works on desktop, tablet and phone."
+    },
+    "languages": [
+      "React",
+      "TypeScript",
+      "CSS3",
+      "Langchain",
+      "Gemini",
+      "Python",
+      "Fast API",
+      "SQLite"
+    ],
+    "type": "IA",
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/tradutor.jpg",
+    "highlight": false,
     "date": "01/05/2023",
-    "siteLink": "",
     "gitHubLink": "https://github.com/GuilhermeVieira05/Tradutor_IA",
     "video": "/videos/tradutorIA.mp4"
   },
   {
+    "id": "10",
+    "title": {
+      "pt": "Cache Aside",
+      "en": "Cache Aside"
+    },
+    "description": {
+      "pt": "API em NestJS que usa o padrão Cache Aside com Redis e mostra ao vivo tempo de resposta, hit e miss, com Grafana e teste de carga em k6.",
+      "en": "NestJS API using the Cache Aside pattern with Redis, showing live response time and hit/miss, with Grafana and k6 load testing."
+    },
+    "languages": [
+      "NestJS",
+      "Redis",
+      "PostgreSQL",
+      "Grafana",
+      "k6"
+    ],
+    "type": "Sistemas",
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/cache.jpg",
+    "highlight": false,
+    "date": "01/10/2026",
+    "gitHubLink": "https://github.com/GuilhermeVieira05/cache-aside-performance"
+  },
+  {
     "id": "2",
-    "title": { "pt": "Criador de Readme", "en": "Criador de Readme" },
-    "description": { "pt": "O ReadmeCreator é uma ferramenta com IA que ajuda a escrever READMEs consistentes, completos e profissionais para qualquer repositório. Conecta-se ao GitHub para importar informações do projeto e agilizar a publicação. Sugere seções úteis (visão geral, instalação, uso, roadmap, licença), otimiza a legibilidade e incentiva boas práticas de documentação. Ideal para acelerar a criação de READMEs padronizados em equipes ou portfólios pessoais.", "en": "O ReadmeCreator é uma ferramenta com IA que ajuda a escrever READMEs consistentes, completos e profissionais para qualquer repositório. Conecta-se ao GitHub para importar informações do projeto e agilizar a publicação. Sugere seções úteis (visão geral, instalação, uso, roadmap, licença), otimiza a legibilidade e incentiva boas práticas de documentação. Ideal para acelerar a criação de READMEs padronizados em equipes ou portfólios pessoais." },
-    "languages": ["React", "TypeScript", "Langchain", "Python", "Fast API", "SQLite", "Gemini"],
-    "type": "Outros",
-    "status": { "pt": "Em Andamento", "en": "In Progress" },
-    "image": "/projectsImages/ComingSoon.jpg",
-    "highlight": true,
-    "date": "01/05/2023"
+    "title": {
+      "pt": "Criador de Readme",
+      "en": "Readme Maker"
+    },
+    "description": {
+      "pt": "Ferramenta de IA que escreve READMEs completos, importando dados do GitHub.",
+      "en": "AI tool that writes complete READMEs, importing repository data from GitHub."
+    },
+    "languages": [
+      "React",
+      "TypeScript",
+      "Langchain",
+      "Python",
+      "Fast API",
+      "SQLite",
+      "Gemini"
+    ],
+    "type": "IA",
+    "status": {
+      "pt": "Em Andamento",
+      "en": "In Progress"
+    },
+    "highlight": false,
+    "date": "01/05/2023",
+    "gitHubLink": "https://github.com/GuilhermeVieira05/ReadmeCreator"
   },
   {
     "id": "3",
-    "title": { "pt": "Portifolio", "en": "Portifolio" },
-    "description": { "pt": "Este portfólio foi pensado para ser dinâmico e conversacional. Além de apresentar meus projetos, experiências e contato, ele traz um assistente de IA que ajuda visitantes a navegar e entender rapidamente o que faço: explica tecnologias usadas, sugere projetos relevantes e responde dúvidas frequentes. A proposta é transformar o portfólio em uma experiência guiada, com descobertas contextualizadas e interação natural.", "en": "Este portfólio foi pensado para ser dinâmico e conversacional. Além de apresentar meus projetos, experiências e contato, ele traz um assistente de IA que ajuda visitantes a navegar e entender rapidamente o que faço: explica tecnologias usadas, sugere projetos relevantes e responde dúvidas frequentes. A proposta é transformar o portfólio em uma experiência guiada, com descobertas contextualizadas e interação natural." },
-    "languages": ["React", "TypeScript", "Langchain", "Gemini", "Python", "Fast API", "Material UI"],
+    "title": {
+      "pt": "Portfólio",
+      "en": "Portfolio"
+    },
+    "description": {
+      "pt": "Este portfólio, com um assistente de IA que ajuda visitantes a achar projetos.",
+      "en": "This portfolio, with an AI assistant that helps visitors find projects."
+    },
+    "languages": [
+      "React",
+      "TypeScript",
+      "Langchain",
+      "Gemini",
+      "Python",
+      "Fast API",
+      "Material UI"
+    ],
     "type": "Sites",
-    "status": { "pt": "Finalizado", "en": "Finished" },
-    "image": "/projectsImages/portifolio.png",
-    "highlight": true,
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/folio.jpg",
+    "highlight": false,
     "date": "01/05/2023",
-    "video": "/videos/portifolio.mp4",
-    "gitHubLink": "https://github.com/GuilhermeVieira05/Portifolio_Lab"
-  },
-  {
-    "id": "4",
-    "title": { "pt": "G-AGRO", "en": "G-AGRO" },
-    "description": { "pt": "O G-Agro é um sistema voltado a produtores e gestores do agronegócio, oferecendo uma visão unificada das operações no campo. Permite organizar propriedades e áreas de produção, acompanhar insumos e atividades (plantio, tratos, colheita), registrar custos e visualizar desempenho por safra. Com painéis sintéticos, facilita a identificação de gargalos, o controle de estoque e a análise de rentabilidade.", "en": "O G-Agro é um sistema voltado a produtores e gestores do agronegócio, oferecendo uma visão unificada das operações no campo. Permite organizar propriedades e áreas de produção, acompanhar insumos e atividades (plantio, tratos, colheita), registrar custos e visualizar desempenho por safra. Com painéis sintéticos, facilita a identificação de gargalos, o controle de estoque e a análise de rentabilidade." },
-    "languages": ["React", "JavaScript", "Java", "SpringBoot", "PostgreSQL"],
-    "type": "Sites",
-    "status": { "pt": "Finalizado", "en": "Finished" },
-    "image": "/projectsImages/gagro.png",
-    "date": "01/05/2023",
-    "video": "/videos/gagro.mp4"
+    "gitHubLink": "https://github.com/GuilhermeVieira05/Portifolio_Lab",
+    "video": "/videos/portifolio.mp4"
   },
   {
     "id": "5",
-    "title": { "pt": "Básico Bem Feito", "en": "Básico Bem Feito" },
-    "description": { "pt": "O Básico Bem Feito nasce da ideia de que simplicidade e capricho elevam a experiência do usuário. É um site estático para academia, construído com atenção a layout responsivo, tipografia legível e acessibilidade. Inclui uma funcionalidade simples de criação de fichas de treino e seções essenciais como planos, horários e contato. Um projeto que prioriza boas práticas de front-end desde o início da jornada.", "en": "O Básico Bem Feito nasce da ideia de que simplicidade e capricho elevam a experiência do usuário. É um site estático para academia, construído com atenção a layout responsivo, tipografia legível e acessibilidade. Inclui uma funcionalidade simples de criação de fichas de treino e seções essenciais como planos, horários e contato. Um projeto que prioriza boas práticas de front-end desde o início da jornada." },
-    "languages": ["HTML5", "CSS3", "JavaScript"],
+    "title": {
+      "pt": "Básico Bem Feito",
+      "en": "Básico Bem Feito"
+    },
+    "description": {
+      "pt": "Site de academia com planos, horários, contato e montador de treino, com foco em acessibilidade.",
+      "en": "Gym website with plans, schedules, contact and a workout builder, built for accessibility."
+    },
+    "languages": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
     "type": "Sites",
-    "status": { "pt": "Finalizado", "en": "Finished" },
-    "image": "/projectsImages/bbf.png",
+    "status": {
+      "pt": "Finalizado",
+      "en": "Finished"
+    },
+    "image": "/projectsImages/shots/basico.jpg",
+    "highlight": false,
     "date": "01/05/2023",
-    "video": "/videos/bbf.mp4"
-  },
-  {
-    "id": "6",
-    "title": { "pt": "Optima", "en": "Optima" },
-    "description": { "pt": "O Optima é um sistema de gestão empresarial que integra os principais processos de uma empresa em um só lugar. Abrange módulos de vendas, compras, estoque e financeiro, permitindo controle do fluxo de ponta a ponta — da entrada de pedidos ao acompanhamento de margens e lucros. Com painéis e relatórios personalizáveis, apoia decisões rápidas e embasadas, reduzindo retrabalho e aumentando a visibilidade operacional.", "en": "O Optima é um sistema de gestão empresarial que integra os principais processos de uma empresa em um só lugar. Abrange módulos de vendas, compras, estoque e financeiro, permitindo controle do fluxo de ponta a ponta — da entrada de pedidos ao acompanhamento de margens e lucros. Com painéis e relatórios personalizáveis, apoia decisões rápidas e embasadas, reduzindo retrabalho e aumentando a visibilidade operacional." },
-    "languages": ["Next.Js", "SCSS", "TypeScript", "Node.js", "Express.js", "Prisma", "PostgreSQL"],
-    "type": "Sites",
-    "status": { "pt": "Finalizado", "en": "Finished" },
-    "image": "/projectsImages/Optima.jpg",
-    "date": "01/05/2023",
-    "video": "/videos/optima.mp4"
+    "video": "/videos/bbf.mp4",
+    "gitHubLink": "https://github.com/GuilhermeVieira05/BasicoBemFeito"
   },
   {
     "id": "7",
-    "title": { "pt": "E-commerce", "en": "E-commerce" },
-    "description": { "pt": "E-commerce full-feature, com catálogo de produtos (categorias, filtros e busca), páginas de produto com variações, carrinho persistente e checkout seguro integrado a um gateway de pagamento. Inclui cálculo de frete, gestão básica de estoque, área do cliente (pedidos e dados), e painel administrativo para CRUD de produtos. Projetado com boas práticas de SEO, acessibilidade e monitoramento de eventos para otimização de conversão.", "en": "E-commerce full-feature, com catálogo de produtos (categorias, filtros e busca), páginas de produto com variações, carrinho persistente e checkout seguro integrado a um gateway de pagamento. Inclui cálculo de frete, gestão básica de estoque, área do cliente (pedidos e dados), e painel administrativo para CRUD de produtos. Projetado com boas práticas de SEO, acessibilidade e monitoramento de eventos para otimização de conversão." },
-    "languages": ["HTML5", "CSS3", "JavaScript", "GSAP"],
-    "type": "E-Commerce",
-    "status": { "pt": "Em Andamento", "en": "In Progress" },
-    "image": "/projectsImages/ComingSoon.jpg",
-    "date": "01/05/2023"
-  },
-  {
-    "id": "9",
-    "title": { "pt": "Voogle", "en": "Voogle" },
-    "description": { "pt": "A Ajunta é uma rede social criada para valorizar e integrar a cena artística de Contagem. Artistas podem criar perfis, publicar trabalhos, se conectar com outros criadores e descobrir oportunidades locais. O objetivo é fortalecer o ecossistema cultural, facilitar parcerias e dar visibilidade a talentos por meio de portfólios, eventos e interações em comunidade.", "en": "A Ajunta é uma rede social criada para valorizar e integrar a cena artística de Contagem. Artistas podem criar perfis, publicar trabalhos, se conectar com outros criadores e descobrir oportunidades locais. O objetivo é fortalecer o ecossistema cultural, facilitar parcerias e dar visibilidade a talentos por meio de portfólios, eventos e interações em comunidade." },
-    "languages": ["React", "Tailwind", "TypeScript"],
-    "type": "Landing Pages",
-    "status": { "pt": "Finalizado", "en": "Finished" },
-    "image": "/projectsImages/voogle.png",
+    "title": {
+      "pt": "E-commerce",
+      "en": "E-commerce"
+    },
+    "description": {
+      "pt": "Loja online completa: catálogo com filtros, carrinho, pagamento, frete e painel administrativo.",
+      "en": "Full online store: filterable catalog, cart, payment, shipping and admin panel."
+    },
+    "languages": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "GSAP"
+    ],
+    "type": "Loja online",
+    "status": {
+      "pt": "Em Andamento",
+      "en": "In Progress"
+    },
+    "highlight": false,
     "date": "01/05/2023",
-    "video": "/videos/voogle.mp4"
+    "gitHubLink": "https://github.com/GuilhermeVieira05/Ecommerce"
   }
 ]

@@ -14,6 +14,6 @@ export type User = {
     whatsapp?: string;
   };
   telefone: string;
-  curriculo: string;
+  curriculo: LocalizedText;
   caracteristicas: LocalizedText[];
 };

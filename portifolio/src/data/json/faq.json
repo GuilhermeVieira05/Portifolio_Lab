@@ -1,0 +1,62 @@
+[
+  {
+    "title": {
+      "pt": "Quanto custa?",
+      "en": "How much does it cost?"
+    },
+    "description": {
+      "pt": "Não tenho tabela de preços: o valor é combinado conforme o que você precisa, como número de páginas, integrações, painel administrativo e conteúdo. Me conte a ideia no WhatsApp, a gente conversa e eu envio uma proposta por escrito antes de começar.",
+      "en": "I don't have a price list: the price is agreed based on what you need, such as number of pages, integrations, admin panel and content. Tell me the idea on WhatsApp, we talk it through and I send a written proposal before we start."
+    }
+  },
+  {
+    "title": {
+      "pt": "Quanto tempo leva?",
+      "en": "How long does it take?"
+    },
+    "description": {
+      "pt": "Uma landing page eu entrego em menos de uma semana. Um site simples leva algumas semanas, contando a conversa inicial, o design, o desenvolvimento e os ajustes. Lojas, sistemas e automações mais complexos levam mais. O prazo vai na proposta e as entregas são por etapas, então você acompanha o andamento.",
+      "en": "I deliver a landing page in under a week. A simple website takes a few weeks, counting the first chat, design, development and adjustments. Stores, systems and more complex automations take longer. The timeline goes in the proposal and delivery is in stages, so you follow the progress."
+    }
+  },
+  {
+    "title": {
+      "pt": "Como funciona a automação com n8n e IA?",
+      "en": "How do n8n and AI automations work?"
+    },
+    "description": {
+      "pt": "Eu mapeio uma tarefa repetitiva do seu dia, como lançar pedidos numa planilha ou responder as mesmas dúvidas, e conecto às suas ferramentas por um fluxo automático. Quando faz sentido, adiciono IA para ler textos, classificar mensagens ou responder clientes.",
+      "en": "I map a repetitive task in your day, like logging orders in a spreadsheet or answering the same questions, and connect it to your tools through an automatic flow. When it makes sense, I add AI to read text, classify messages or reply to customers."
+    }
+  },
+  {
+    "title": {
+      "pt": "O que é RAG e quando vale a pena?",
+      "en": "What is RAG and when is it worth it?"
+    },
+    "description": {
+      "pt": "RAG é uma IA que consulta os seus próprios documentos antes de responder. Vale a pena quando sua equipe perde tempo procurando informação em contratos, manuais ou históricos, ou quando você quer um atendimento que responda com base no que a sua empresa realmente diz.",
+      "en": "RAG is an AI that looks up your own documents before answering. It is worth it when your team wastes time searching contracts, manuals or records, or when you want support that answers from what your company really says."
+    }
+  },
+  {
+    "title": {
+      "pt": "Você cuida da hospedagem e do domínio?",
+      "en": "Do you handle hosting and the domain?"
+    },
+    "description": {
+      "pt": "Posso configurar tudo, deixando hospedagem e domínio no nome da sua empresa, para você manter o controle. Na proposta fica combinado quem paga cada custo recorrente, como domínio e servidor.",
+      "en": "I can set everything up, keeping hosting and domain under your company's name so you stay in control. The proposal states who pays each recurring cost, such as domain and server."
+    }
+  },
+  {
+    "title": {
+      "pt": "E depois que entregar?",
+      "en": "What happens after delivery?"
+    },
+    "description": {
+      "pt": "Eu explico como o projeto funciona e, na proposta, combinamos o suporte: ajustes pontuais ou manutenção mensal. Você escolhe o que faz sentido para o seu negócio.",
+      "en": "I explain how the project works and, in the proposal, we agree on support: one-off adjustments or monthly maintenance. You pick what makes sense for your business."
+    }
+  }
+]
