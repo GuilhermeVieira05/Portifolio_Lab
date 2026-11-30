@@ -5,7 +5,7 @@ import { mailtoUrl, whatsappUrl } from "../lib/contact";
 export function CtaBand() {
   const { t } = useTranslation();
   return (
-    <section className="sec">
+    <section className="sec" data-from="cta">
       <Glass className="cta">
         <div>
           <h2 className="h2">{t("site.ctaTitle")}</h2>

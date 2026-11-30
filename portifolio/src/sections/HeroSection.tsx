@@ -7,7 +7,7 @@ export function HeroSection() {
   const { t } = useTranslation();
   const trust = t("site.trust", { returnObjects: true }) as string[];
   return (
-    <section className="hero">
+    <section className="hero" data-from="hero">
       <div className="hi">
         <div>
           <p className="pill"><span className="live" />{t("site.avail")}</p>

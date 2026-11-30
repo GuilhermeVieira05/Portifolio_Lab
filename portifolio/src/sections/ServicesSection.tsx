@@ -10,7 +10,7 @@ export function ServicesSection() {
   const { t } = useTranslation();
   const l = useL();
   return (
-    <Section>
+    <Section from="servicos">
       <SectionHead eyebrow={t("site.svcEy")} title={t("site.svcTitle")} lead={t("site.svcIntro")} />
       <div className="sv">
         {(servicesJson as ServiceItem[]).map((s) => {

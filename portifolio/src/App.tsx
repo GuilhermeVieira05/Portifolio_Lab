@@ -16,6 +16,7 @@ import { ProjectsAdmin } from "./pages/admin/ProjectsAdmin";
 import { SkillsAdmin } from "./pages/admin/SkillsAdmin";
 import { ServicesAdmin, FaqAdmin, ProcessAdmin } from "./pages/admin/ServicesAdmin";
 import { UserAdmin } from "./pages/admin/UserAdmin";
+import { AnalyticsAdmin } from "./pages/admin/AnalyticsAdmin";
 
 const AdminShell = () => (
   <AdminThemeProvider>
@@ -53,6 +54,7 @@ export default function App() {
               <Route path="process" element={<ProcessAdmin />} />
               <Route path="faq" element={<FaqAdmin />} />
               <Route path="user" element={<UserAdmin />} />
+              <Route path="analytics" element={<AnalyticsAdmin />} />
             </Route>
           </Route>
         </Routes>

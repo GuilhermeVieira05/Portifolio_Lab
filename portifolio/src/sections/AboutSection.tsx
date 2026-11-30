@@ -10,7 +10,7 @@ export function AboutSection() {
   const l = useL();
   const paragraphs = l(userData.desc).split(/\n{2,}/).filter(Boolean);
   return (
-    <Section>
+    <Section from="sobre">
       <div className="ab">
         <Glass className="ph">
           <span>{userData.name}</span>

@@ -7,10 +7,12 @@ import DesignServicesIcon from "@mui/icons-material/DesignServices";
 import PersonIcon from "@mui/icons-material/Person";
 import QuizIcon from "@mui/icons-material/Quiz";
 import RouteIcon from "@mui/icons-material/Route";
+import InsightsIcon from "@mui/icons-material/Insights";
 import { useNavigate } from "react-router-dom";
 import { AdminLayout } from "./AdminLayout";
 
 const SECTIONS = [
+  { key: "analytics", label: "Métricas", description: "Visitas, cliques e contatos", icon: InsightsIcon },
   { key: "experiences", label: "Experiências", description: "Linha do tempo profissional", icon: WorkHistoryIcon },
   { key: "projects", label: "Projetos", description: "Cards do portfólio", icon: FolderCopyIcon },
   { key: "skills", label: "Skills", description: "Tecnologias e ferramentas", icon: BuildCircleIcon },
