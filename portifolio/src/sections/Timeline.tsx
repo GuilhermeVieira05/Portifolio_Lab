@@ -3,6 +3,7 @@ import { Glass } from "../ui";
 import experiencesJson from "../data/json/experiences.json";
 import type { ExperienceType } from "../Types/ExperienceType";
 import { useIsPt, useL } from "../hooks/useL";
+import { ExperienceDescription } from "./ExperienceDescription";
 
 const GROUP_ORDER: { key: string; title: "expTitle" | "eduTitle" | "volTitle" }[] = [
   { key: "Trabalho", title: "expTitle" },
@@ -56,7 +57,7 @@ export function Timeline() {
             </small>
             <div>
               <h3>{l(e.role)} · {l(e.company)}</h3>
-              <p>{l(e.description)}</p>
+              <ExperienceDescription text={l(e.description)} />
             </div>
           </Glass>
         ))}

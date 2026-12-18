@@ -53,7 +53,13 @@ export const ExperiencesAdmin: React.FC = () => (
           onChange={(e) => update({ ...item, finalDate: e.target.value || null })}
           helperText="Deixe em branco se for o atual"
         />
-        <LocalizedTextField label="Descrição" value={item.description} onChange={(v) => update({ ...item, description: v })} multiline />
+        <LocalizedTextField
+          label="Descrição"
+          value={item.description}
+          onChange={(v) => update({ ...item, description: v })}
+          helperText={'Uma linha começando com "- " vira tópico. "Título: texto" deixa o título em negrito.'}
+          multiline
+        />
       </>
     )}
   />
