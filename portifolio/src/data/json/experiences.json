@@ -12,8 +12,8 @@
     "startDate": "01/2026",
     "finalDate": null,
     "description": {
-      "pt": "Bug Owner: levei o SLA de menos de 40% para mais de 95%, reestruturei o fluxo de resolução de bugs e introduzi Mutation Testing nos PRs. Stack: TypeScript, Angular, NestJS, MySQL, Redis, Docker, Grafana e Loki. Automatizo processos internos com n8n.",
-      "en": "Bug Owner: raised SLA from under 40% to over 95%, restructured the bug resolution workflow and introduced Mutation Testing in PRs. Stack: TypeScript, Angular, NestJS, MySQL, Redis, Docker, Grafana and Loki. I automate internal processes with n8n."
+      "pt": "- Bug Owner com 2 meses de empresa: assumi os bugs reportados, o SLA e a distribuição para o time, e levei o cumprimento do SLA de menos de 40% para mais de 95%.\n- Do ticket ao PR com IA: automatizei o fluxo de ponta a ponta. O ticket chega pelo HubSpot, o n8n organiza, o Claude investiga e propõe a correção, e o GitHub Actions abre o PR para revisão humana.\n- Qualidade: introduzi mutation testing nos PRs e métricas de cobertura de testes por jornada do usuário.\n- Stack: TypeScript, Angular, NestJS, MySQL, Redis, Docker, AWS, Grafana, Loki e n8n.",
+      "en": "- Bug Owner two months in: took ownership of reported bugs, SLA and team assignment, raising SLA compliance from under 40% to over 95%.\n- Ticket to PR with AI: automated the flow end to end. Tickets arrive through HubSpot, n8n organizes them, Claude investigates and proposes the fix, and GitHub Actions opens the PR for human review.\n- Quality: introduced mutation testing in PRs and test coverage metrics per user journey.\n- Stack: TypeScript, Angular, NestJS, MySQL, Redis, Docker, AWS, Grafana, Loki and n8n."
     },
     "type": {
       "pt": "Trabalho",

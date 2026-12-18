@@ -69,3 +69,4 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);f
 .brand{white-space:nowrap}@media(max-width:720px){.brand{font-size:16px;padding-right:6px;gap:8px}.nav-in{padding-left:14px}}
 .site .lk{display:inline-flex;align-items:center;justify-content:center;line-height:1}.site .lg{display:inline-flex;align-items:center;justify-content:center}
 .site .brand-logo{width:28px;height:28px;border-radius:8px;display:block}
+.site .tr .xp-list{display:grid;gap:8px;margin-top:10px}.site .tr .xp-list li{position:relative;padding-left:20px;color:var(--mu);font-size:16px}.site .tr .xp-list li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,var(--v),var(--c))}.site .tr .xp-list strong{color:var(--tx);font-weight:700}

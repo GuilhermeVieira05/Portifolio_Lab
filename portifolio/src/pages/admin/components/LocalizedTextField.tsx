@@ -7,14 +7,16 @@ type Props = {
   value: LocalizedText;
   onChange: (next: LocalizedText) => void;
   multiline?: boolean;
+  helperText?: string;
 };
 
-export const LocalizedTextField: React.FC<Props> = ({ label, value, onChange, multiline }) => (
+export const LocalizedTextField: React.FC<Props> = ({ label, value, onChange, multiline, helperText }) => (
   <Box sx={{ display: "flex", gap: 2, flexDirection: { xs: "column", sm: "row" } }}>
     <TextField
       label={`${label} (PT)`}
       value={value.pt}
       onChange={(e) => onChange({ ...value, pt: e.target.value })}
+      helperText={helperText}
       multiline={multiline}
       minRows={multiline ? 3 : undefined}
       fullWidth
